@@ -17,7 +17,7 @@ code aanpassen in vscode omdat die gelinked is aan mijn domein naam
 2.Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.
 6 verschilelnde factoren hoe fluide het is hoe interactief het is hoe toegangelijk het is hoe veel dat a het op neemt en hoe expresief het is en heo leuk verassend het is
 
-3.Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
+3.Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
 https://ky.fyi/
 https://timobecker.com/
 
@@ -97,6 +97,13 @@ witruimte
 <details>
 <summary>26-11</summary>
 ik vandaag niet heel veel tijd dus ik de code op geschoon door de tijdelijke divjes weg te halen en geprobeerd om de do and dont te gerbruiken en en ik heb  nog een film rol toe te voegen 
+</details>
+<details>
+<summary>27-11</summary>
+feedback van gesprek met leraar:
+meer vragen aan de leraren of het goed is dus nu wat meer dingen verwijderen 
+meer css code in elkaar zetten zodat je beter kan zien waar het bij hoort 
+read me aanpassen
 </details>
 <details>
 <summary>23-11</summary>

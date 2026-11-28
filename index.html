@@ -26,60 +26,74 @@
     </header>
 
     <main>
-      <input type="checkbox" id="toggle" hidden />
-
       <ul>
-        <li>
-          <section class="rol">
-            <ul class="film">
-              <li>
-                <div class="frame"></div>
-              </li>
+        <li class="item">
+          <ul class="film">
+            <li class="frame"></li>
+            <li class="frame">
+              <h2>Lord of the Rings</h2>
+              <p>
+                Een episch fantasy-film over de strijd tussen goed en kwaad.
+              </p>
+            </li>
+            <li class="frame"></li>
+          </ul>
 
-              <li class="frame">
-                <h2>Lord of the Rings</h2>
-                <p>
-                  Een episch fantasy-film over de strijd tussen goed en kwaad.
-                </p>
-              </li>
-              <li>
-                <div class="frame"></div>
-              </li>
-            </ul>
-
-            <label for="toggle">
-              <img
-                src="images/filmrol versie5.svg"
-                alt="Filmrol"
-                class="filmrol"
+          <label class="filmrol">
+            <input class="toggle" type="checkbox" />
+            <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <title>Lord of the Rings</title>
+              <path
+                id="rol-boog-1"
+                d="M 20 45 A 30 30 0 0 1 80 48"
+                fill="none"
               />
-            </label>
-          </section>
+              <text>
+                <textPath
+                  href="#rol-boog-1"
+                  startOffset="50%"
+                  text-anchor="middle"
+                >
+                  Lord of the Rings
+                </textPath>
+              </text>
+            </svg>
+          </label>
         </li>
-        <li>
-          <section class="rol rol2">
-            <ul class="film film2">
-              <li>
-                <div class="frame"></div>
-              </li>
 
+        <li class="item">
+          <section class="rol rol-rechts">
+            <ul class="film">
+              <li class="frame"></li>
               <li class="frame">
                 <h2>Lord of the Rings</h2>
                 <p>
                   Een episch fantasy-film over de strijd tussen goed en kwaad.
                 </p>
               </li>
-              <li>
-                <div class="frame"></div>
-              </li>
+              <li class="frame"></li>
             </ul>
 
-            <label for="toggle">
-              <img
-                src="images/filmrol versie5.svg"
-                alt="Filmrol"
-                class="filmrol filmrol2"
-              />
+            <label class="filmrol">
+              <input class="toggle" type="checkbox" />
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <path
+                  id="rol-boog-2"
+                  d="M 20 50 A 30 30 0 0 1 80 50"
+                  fill="none"
+                />
+                <text>
+                  <textPath
+                    href="#rol-boog-2"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    Lord of the Rings
+                  </textPath>
+                </text>
+              </svg>
             </label>
           </section>
         </li>

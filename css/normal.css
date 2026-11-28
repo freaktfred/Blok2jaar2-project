@@ -24,6 +24,8 @@ html {
 }
 
 body {
+  /* font-family: "Comic Relief", system-ui; */
+  overflow-x: clip;
   background-color: #e61313;
 }
 
@@ -31,52 +33,34 @@ img {
   max-width: 100%;
 }
 
-body {
-  /* font-family: "Comic Relief", system-ui; */
-  overflow-x: clip;
-  background-color: #e61313;
-}
 ul {
   list-style: none;
-  padding: 0; /* haalt ook de standaard inspringing weg */
+  padding: 0;
   margin: 0;
 }
+
 /**************************
 * MARK: Header
 **************************/
 
 header {
   display: flex;
+  gap: 1rem;
+}
 
-  li {
-    list-style: none;
-    display: flex;
-    gap: 1rem;
-    list-style: none;
-  }
+/**************************
+* MARK: Rol
+**************************/
+
+.item {
+  margin-block-end: 2rem;
+  padding-inline-start: -30vw; /* hier: hoever naar rechts de rol en film starten */
+  --rolbreedte: 80vw;
+  --afstand: calc(var(--rolbreedte) * 1.6);
 }
 
 .rol {
-  position: relative;
-}
-/**************************
-* MARK: Filmrol
-**************************/
-.filmrol {
-  position: relative;
-  z-index: 2;
-  left: -450px;
-  width: 800px;
-  height: 800px;
-  object-fit: cover;
-  cursor: pointer;
-  transition: transform 1.2s ease;
-}
-
-main:has(#toggle:checked) .filmrol {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateX(1450px) rotate(180deg);
+  position: relative; /* de film positioneert t.o.v. de rol */
 }
 
 /**************************
@@ -85,72 +69,147 @@ main:has(#toggle:checked) .filmrol {
 
 .film {
   position: absolute;
-  transform: translate(-100em, 11em);
+  inset-block-start: 50%;
   z-index: 0;
+
+  margin-inline-start: -20vw; /* hier: hoever de rol buiten beeld begint */
+
   display: flex;
-  gap: 12px;
-  width: max-content;
-  padding: 64px 32px;
-  padding-right: 256px;
+  gap: 0.75rem;
+  inline-size: max-content;
+  padding: 4rem 2rem 4rem 16rem;
 
   background: #111;
-  opacity: 1;
   pointer-events: none;
-  transition:
-    transform 1.2s ease,
-    opacity 0.8s ease;
+
+  translate: calc(-0.25 * var(--rolbreedte) - var(--afstand)) -50%;
+  transition: translate 1.2s ease;
 }
 
+/* perforatiegaatjes */
 .film::before,
 .film::after {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
-  height: 36px;
+  inset-inline: 0;
+  block-size: 2.25rem;
+
   background-color: #f006;
-  background-image: radial-gradient(circle, #fff 7px, #000 7px);
-  background-position: 7px 0;
-  background-size: 30px 36px;
+  background-image: radial-gradient(circle, #fff 0.45rem, #000 0.45rem);
+  background-position: 0.45rem 0;
+  background-size: 1.9rem 2.25rem;
 }
 
-main:has(#toggle:checked) .film {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translate(-10em, 11em);
-}
 .film::before {
-  top: 0;
+  inset-block-start: 0;
 }
 
 .film::after {
-  bottom: 0;
+  inset-block-end: 0;
 }
 
 .frame {
-  width: 400px;
-  height: 300px;
+  inline-size: 15rem;
+  aspect-ratio: 4 / 3;
   background: #888;
 }
 
-.rol2 {
-  transform: translate(0px, -350px);
+/**************************
+* MARK: Filmrol
+**************************/
+
+.filmrol {
+  position: relative; /* nodig voor z-index */
+  z-index: 2;
+
+  margin-inline-start: -20vw; /* hier: hoever de rol buiten beeld begint */
+
+  display: grid;
+  inline-size: var(--rolbreedte);
+  cursor: pointer;
+
+  transition:
+    translate 1.2s ease,
+    rotate 1.2s ease;
 }
-.film2 {
-  transform: translate(90em, 11em);
-  padding-right: 32px;
-  padding-left: 256px;
+
+.filmrol > * {
+  grid-area: 1 / 1; /* img, svg en checkbox over elkaar */
 }
-.filmrol2 {
-  transform: translateX(1450px);
+
+.filmrol img,
+.filmrol svg {
+  inline-size: 100%;
+  block-size: auto;
 }
-main:has(#toggle:checked) .filmrol2 {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateX(2em) rotate(-180deg);
+
+.filmrol svg {
+  pointer-events: none; /* klik gaat door naar het label */
 }
-main:has(#toggle:checked) .film2 {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translate(2em, 11em);
+
+.filmrol text {
+  font-size: 0.4rem; /* schaalt mee met de viewBox */
+  fill: #000;
+  transform: rotate(30deg);
+  transform-origin: 50px 50px; /* middelpunt van de viewBox */
+}
+
+/* checkbox onzichtbaar, maar nog wel met toetsenbord te bedienen */
+.toggle {
+  display: none;
+  opacity: 0;
+  inline-size: 0;
+  block-size: 0;
+}
+
+.filmrol:has(.toggle:focus-visible) {
+  outline: 0.2rem solid currentColor;
+}
+
+/**************************
+* MARK: Open-state (eerste rol)
+**************************/
+
+.item:has(.toggle:checked) .film {
+  translate: calc(0.2 * var(--rolbreedte)) -50%;
+}
+
+.item:has(.toggle:checked) .filmrol {
+  translate: 200% 0; /* = 1,6 × de eigen breedte = --afstand */
+  rotate: 180deg;
+}
+
+/**************************
+* MARK: Rol die van rechts komt
+**************************/
+
+/* .rol-rechts .film {
+  padding: 4rem 16rem 4rem 2rem;
+  translate: 90em -50%;
+}
+
+.rol-rechts .filmrol {
+  translate: 450% 0;
+}
+
+.item:has(.toggle:checked) .rol-rechts .film {
+  translate: 2em -50%;
+}
+
+.item:has(.toggle:checked) .rol-rechts .filmrol {
+  translate: 0 0; 
+  rotate: -180deg;
+} */
+
+/**************************
+* MARK: Groter scherm
+**************************/
+
+@media (min-width: 50em) {
+  .frame {
+    inline-size: 25rem;
+  }
+  .item {
+    --rolbreedte: 40rem;
+  }
 }
