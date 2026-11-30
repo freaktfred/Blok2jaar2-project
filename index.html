@@ -26,8 +26,10 @@
     </header>
 
     <main>
+      <input class="toggle" id="toggle" type="checkbox" />
+
       <ul>
-        <li class="item">
+        <li class="film-container">
           <ul class="film">
             <li class="frame"></li>
             <li class="frame">
@@ -39,8 +41,7 @@
             <li class="frame"></li>
           </ul>
 
-          <label class="filmrol">
-            <input class="toggle" type="checkbox" />
+          <label class="filmrol" for="toggle">
             <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
             <svg viewBox="0 0 100 100" aria-hidden="true">
               <title>Lord of the Rings</title>
@@ -62,40 +63,38 @@
           </label>
         </li>
 
-        <li class="item">
-          <section class="rol rol-rechts">
-            <ul class="film">
-              <li class="frame"></li>
-              <li class="frame">
-                <h2>Lord of the Rings</h2>
-                <p>
-                  Een episch fantasy-film over de strijd tussen goed en kwaad.
-                </p>
-              </li>
-              <li class="frame"></li>
-            </ul>
+        <li class="film-container rol-rechts">
+          <ul class="film film-rechts">
+            <li class="frame"></li>
+            <li class="frame">
+              <h2>Lord of the Rings</h2>
+              <p>
+                Een episch fantasy-film over de strijd tussen goed en kwaad.
+              </p>
+            </li>
+            <li class="frame"></li>
+          </ul>
 
-            <label class="filmrol">
-              <input class="toggle" type="checkbox" />
-              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <path
-                  id="rol-boog-2"
-                  d="M 20 50 A 30 30 0 0 1 80 50"
-                  fill="none"
-                />
-                <text>
-                  <textPath
-                    href="#rol-boog-2"
-                    startOffset="50%"
-                    text-anchor="middle"
-                  >
-                    Lord of the Rings
-                  </textPath>
-                </text>
-              </svg>
-            </label>
-          </section>
+          <label class="filmrol filmrol-rechtslabel" for="toggle">
+            <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <title>Lord of the Rings</title>
+              <path
+                id="rol-boog-2"
+                d="M 20 47 A 30 30 0 0 1 80 48"
+                fill="none"
+              />
+              <text class="tekst-filmrolrechts">
+                <textPath
+                  href="#rol-boog-2"
+                  startOffset="50%"
+                  text-anchor="middle"
+                >
+                  Lord of the Rings
+                </textPath>
+              </text>
+            </svg>
+          </label>
         </li>
       </ul>
     </main>

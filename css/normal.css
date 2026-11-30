@@ -52,7 +52,7 @@ header {
 * MARK: Rol
 **************************/
 
-.item {
+.film-container {
   margin-block-end: 2rem;
   padding-inline-start: -30vw; /* hier: hoever naar rechts de rol en film starten */
   --rolbreedte: 80vw;
@@ -153,13 +153,25 @@ header {
   transform: rotate(30deg);
   transform-origin: 50px 50px; /* middelpunt van de viewBox */
 }
+.filmrol-rechtslabel text {
+  font-size: 0.4rem; /* schaalt mee met de viewBox */
+  fill: #000;
+  transform: rotate(-35deg);
+  transform-origin: 50px 50px; /* middelpunt van de viewBox */
+}
 
-/* checkbox onzichtbaar, maar nog wel met toetsenbord te bedienen */
 .toggle {
-  display: none;
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
   opacity: 0;
-  inline-size: 0;
-  block-size: 0;
+  inline-size: 1px;
+  block-size: 1px;
+  pointer-events: none;
+}
+
+.toggle:focus-visible + ul .filmrol {
+  outline: 0.2rem solid currentColor;
 }
 
 .filmrol:has(.toggle:focus-visible) {
@@ -170,11 +182,11 @@ header {
 * MARK: Open-state (eerste rol)
 **************************/
 
-.item:has(.toggle:checked) .film {
+.film-container:has(.toggle:checked) .film {
   translate: calc(0.2 * var(--rolbreedte)) -50%;
 }
 
-.item:has(.toggle:checked) .filmrol {
+.film-container:has(.toggle:checked) .filmrol {
   translate: 200% 0; /* = 1,6 × de eigen breedte = --afstand */
   rotate: 180deg;
 }
@@ -182,24 +194,46 @@ header {
 /**************************
 * MARK: Rol die van rechts komt
 **************************/
-
-/* .rol-rechts .film {
-  padding: 4rem 16rem 4rem 2rem;
-  translate: 90em -50%;
+main:has(#toggle:checked) .film {
+  translate: calc(0.2 * var(--rolbreedte)) -50%;
 }
 
+main:has(#toggle:checked) .filmrol {
+  translate: 200% 0;
+  rotate: 180deg;
+}
+
+/* open-state, rol die van rechts komt */
+main:has(#toggle:checked) .film-rechts {
+  translate: 120em -50%;
+}
+
+main:has(#toggle:checked) .rol-rechts .filmrol {
+  translate: 100em 0;
+  rotate: -180deg;
+}
+.film-container {
+  position: relative;
+}
+
+.rol-rechts {
+  translate: -100em -50%;
+}
+.film-rechts {
+  translate: 200em -50%;
+}
 .rol-rechts .filmrol {
   translate: 450% 0;
 }
 
-.item:has(.toggle:checked) .rol-rechts .film {
-  translate: 2em -50%;
+.film-container:has(.toggle:checked) .film-rechts {
+  translate: 120em -50%;
 }
 
-.item:has(.toggle:checked) .rol-rechts .filmrol {
-  translate: 0 0; 
+.rol-rechts:has(.toggle:checked) .filmrol {
+  translate: 100em 0;
   rotate: -180deg;
-} */
+}
 
 /**************************
 * MARK: Groter scherm
@@ -209,7 +243,7 @@ header {
   .frame {
     inline-size: 25rem;
   }
-  .item {
+  .film-container {
     --rolbreedte: 40rem;
   }
 }
