@@ -106,6 +106,10 @@ meer css code in elkaar zetten zodat je beter kan zien waar het bij hoort
 read me aanpassen
 </details>
 <details>
+<summary>29-11</summary>
+
+</details>
+<details>
 <summary>23-11</summary>
 
 </details>
