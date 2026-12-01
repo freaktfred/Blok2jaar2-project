@@ -105,10 +105,34 @@
           name="access_key"
           value="cd46fefa-e36f-44d3-bc0d-607334dbf894"
         />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Naam
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Bericht
+            <textarea name="message" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <label>
+            <input type="checkbox" />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+          <button type="submit">Submit</button>
+        </fieldset>
       </form>
     </footer>
   </body>

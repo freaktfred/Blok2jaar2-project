@@ -1,4 +1,25 @@
 <details>
+<summary>23-11</summary>
+
+</details>
+
+<details>
+<summary>29-11</summary>
+
+Wat zijn HTML landmark role elements?
+dingen zoals main footer of header
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+dingen zoals h1 of een img en op een logische manier zodat je ze makkelijk kan kopieren of tergu halen om aan te passen zodat je ze makkelijk kan vinden
+
+Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+ik probeer ze te vermeiden tenzij het te veel moeite is.en mijn vermoedens niet vercompleet.
+
+ik heb ook geleerd over hoe je elementen kan laten pulseren en dit heb ik toegepast op mijn filmrollen om de gerbuiker te laten klikken
+
+</details>
+
+<details>
 <summary>9-11</summary>
 
 1. Leg uit wat een source hosting platform is en voor welke jij gekozen hebt.
@@ -104,12 +125,4 @@ feedback van gesprek met leraar:
 meer vragen aan de leraren of het goed is dus nu wat meer dingen verwijderen 
 meer css code in elkaar zetten zodat je beter kan zien waar het bij hoort 
 read me aanpassen
-</details>
-<details>
-<summary>29-11</summary>
-
-</details>
-<details>
-<summary>23-11</summary>
-
 </details>
