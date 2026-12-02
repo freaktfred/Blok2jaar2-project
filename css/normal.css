@@ -1,6 +1,6 @@
 /**************************
-* MARK: Fonts
-**************************/
+  * MARK: Fonts
+  **************************/
 
 @font-face {
   font-family: "Comic Relief";
@@ -10,8 +10,8 @@
 }
 
 /**************************
-* MARK: Algemene styling
-**************************/
+  * MARK: Algemene styling
+  **************************/
 
 html {
   color-scheme: light dark;
@@ -44,8 +44,8 @@ ul {
 }
 
 /**************************
-* MARK: Header
-**************************/
+  * MARK: Header
+  **************************/
 
 header {
   display: flex;
@@ -53,8 +53,8 @@ header {
 }
 
 /**************************
-* MARK: Rol
-**************************/
+  * MARK: Rol
+  **************************/
 
 .film-container {
   position: relative; /* de film positioneert t.o.v. dit item */
@@ -72,8 +72,8 @@ header {
 }
 
 /**************************
-* MARK: Film
-**************************/
+  * MARK: Film
+  **************************/
 
 .film {
   position: absolute;
@@ -141,8 +141,8 @@ header {
 }
 
 /**************************
-* MARK: Filmrol
-**************************/
+  * MARK: Filmrol
+  **************************/
 
 .filmrol {
   position: relative; /* nodig voor z-index */
@@ -173,7 +173,7 @@ header {
   pointer-events: none;
   animation: wijs 1.2s ease-in-out infinite;
   opacity: 1;
-  transition: opacity 0.2s ease 1.2s;
+  transition: opacity 0.2s ease 0.5s;
 }
 
 @keyframes wijs {
@@ -291,8 +291,8 @@ header {
 }
 
 /**************************
-* MARK: Open-state (per film-groep)
-**************************/
+  * MARK: Open-state (per film-groep)
+  **************************/
 .film-groep {
   margin-bottom: 10rem;
 }
@@ -306,8 +306,8 @@ header {
 }
 
 /**************************
-* MARK: Rol aan de rechterkant (gespiegeld)
-**************************/
+  * MARK: Rol aan de rechterkant (gespiegeld)
+  **************************/
 
 .rol-rechts .film {
   inset-inline-end: 0;
@@ -333,8 +333,8 @@ header {
 }
 
 /**************************
-* MARK: Form
-**************************/
+  * MARK: Form
+  **************************/
 
 form {
   max-width: 30em;

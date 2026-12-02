@@ -1,8 +1,13 @@
 <details>
-<summary>23-11</summary>
+<summary>23-12</summary>
 
 </details>
-
+<details>
+<summary>2-12</summary>
+<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" witdh="600">
+<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" witdh="600">
+we hebben dark patterns verbeterd van amazon om deze niet meer te hebben
+</details>
 <details>
 <summary>29-11</summary>
 
