@@ -156,15 +156,90 @@ header {
 
   transition:
     translate 1.2s ease,
-    rotate 1.2s ease;
+    rotate 1.2s ease,
+    scale 0.3s ease,
+    filter 0.3s ease;
 }
+.filmrol::after {
+  content: "";
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: end;
+  inline-size: calc(4 * var(--u));
+  aspect-ratio: 1;
+  border-block-start: 0.3rem solid #fff;
+  border-inline-end: 0.3rem solid #fff;
+  rotate: 45deg; /* wijst naar rechts */
+  pointer-events: none;
+  animation: wijs 1.2s ease-in-out infinite;
+  opacity: 1;
+  transition: opacity 0.2s ease 1.2s;
+}
+
+@keyframes wijs {
+  50% {
+    translate: 0.75rem 0;
+  }
+}
+
+.film-groep:has(.toggle:checked) .filmrol::after {
+  opacity: 0;
+  transition-delay: 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filmrol::after {
+    animation: none;
+  }
+}
+.rol-rechts .filmrol::after {
+  justify-self: start; /* links in plaats van rechts */
+  rotate: -135deg; /* wijst naar links */
+  animation-name: wijs-links;
+}
+
+@keyframes wijs-links {
+  50% {
+    translate: -0.75rem 0;
+  } /* beweegt naar links */
+}
+.filmrol > * {
+  grid-area: 1 / 1; /* img en svg over elkaar */
+}
+
+.filmrol img,
+.filmrol svg {
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.filmrol svg {
+  pointer-events: none; /* klik gaat door naar het label */
+  z-index: 1; /* de titel ligt boven de afbeelding en de gloed */
+}
+
+.filmrol text {
+  font-size: 0.4rem; /* schaalt mee met de viewBox, dus ook met het scherm */
+  fill: #000;
+  transform: rotate(30deg);
+  transform-origin: 50px 50px; /* middelpunt van de viewBox */
+}
+
+.filmrol-rechtslabel text {
+  transform: rotate(-35deg);
+}
+
+/* hover en klikken */
 .filmrol:hover {
   scale: 1.05;
   filter: brightness(1.15) drop-shadow(0 0 0.75rem #fff8);
 }
+
 .filmrol:active {
   scale: 0.95;
 }
+
+/* puls */
 @keyframes puls {
   0%,
   100% {
@@ -179,40 +254,24 @@ header {
   animation: puls 2.5s ease-in-out infinite;
 }
 
-main:has(#toggle:checked) .filmrol img,
+/* de puls stopt bij hover en als die film open is */
+.film-groep:has(.toggle:checked) .filmrol img,
 .filmrol:hover img {
   animation: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .filmrol {
+    transition: none;
+  }
+
   .filmrol img {
     animation: none;
   }
-}
-.filmrol > * {
-  grid-area: 1 / 1; /* img en svg over elkaar */
-}
 
-.filmrol img,
-.filmrol svg {
-  inline-size: 100%;
-  block-size: auto;
-}
-
-.filmrol svg {
-  pointer-events: none; /* klik gaat door naar het label */
-  z-index: 1; /* boven de film, onder de rol */
-}
-
-.filmrol text {
-  font-size: 0.4rem; /* schaalt mee met de viewBox, dus ook met het scherm */
-  fill: #000;
-  transform: rotate(30deg);
-  transform-origin: 50px 50px; /* middelpunt van de viewBox */
-}
-
-.filmrol-rechtslabel text {
-  transform: rotate(-35deg);
+  .filmrol:hover {
+    scale: 1;
+  }
 }
 
 /* verborgen checkbox, wel bereikbaar met het toetsenbord */
@@ -228,17 +287,20 @@ main:has(#toggle:checked) .filmrol img,
 
 .toggle:focus-visible + ul .filmrol {
   outline: 0.2rem solid currentColor;
+  outline-offset: 0.25rem;
 }
 
 /**************************
-* MARK: Open-state (beide rollen tegelijk)
+* MARK: Open-state (per film-groep)
 **************************/
-
-main:has(#toggle:checked) .film {
+.film-groep {
+  margin-bottom: 10rem;
+}
+.film-groep:has(.toggle:checked) .film {
   translate: calc(0.2 * var(--rolbreedte)) -50%;
 }
 
-main:has(#toggle:checked) .filmrol {
+.film-groep:has(.toggle:checked) .filmrol {
   translate: 200% 0; /* = --afstand */
   rotate: 180deg;
 }
@@ -252,6 +314,7 @@ main:has(#toggle:checked) .filmrol {
   margin-inline: 0 calc(-1 * var(--uitschuiving));
   padding-inline-start: calc(12 * var(--u));
   padding-inline-end: calc(2 * var(--u));
+
   /* gesloten: de open-plek plus de afstand, naar rechts */
   translate: calc(-0.2 * var(--rolbreedte) + var(--afstand)) -50%;
 }
@@ -260,33 +323,39 @@ main:has(#toggle:checked) .filmrol {
   margin-inline: auto calc(-1 * var(--uitschuiving));
 }
 
-main:has(#toggle:checked) .rol-rechts .film {
+.film-groep:has(.toggle:checked) .rol-rechts .film {
   translate: calc(-0.2 * var(--rolbreedte)) -50%;
 }
 
-main:has(#toggle:checked) .rol-rechts .filmrol {
+.film-groep:has(.toggle:checked) .rol-rechts .filmrol {
   translate: -200% 0;
   rotate: -180deg;
 }
+
 /**************************
-* MARK: form 
+* MARK: Form
 **************************/
+
 form {
   max-width: 30em;
   margin-top: 10em;
 }
+
 label {
   display: grid;
 }
+
 label:has(input[type="checkbox"]) {
   display: flex;
 }
+
 textarea {
   field-sizing: content;
   min-height: 10lh;
   padding: 1em;
   caret-color: deeppink;
 }
+
 input,
 textarea {
   font: inherit;
@@ -298,6 +367,7 @@ fieldset {
   background: rgb(219, 55, 80);
   margin-block-end: 1em;
 }
+
 legend {
   background: inherit;
   width: 100%;
@@ -305,20 +375,24 @@ legend {
   padding: 0.5em 1em 0;
   font-weight: bold;
 }
+
 input:focus,
 textarea:focus,
 button:focus {
   outline: 0.2em solid deeppink;
   outline-offset: 0.2em;
 }
+
 input:valid,
 textarea:valid {
   border: 1px solid var(--highlight-valid);
 }
+
 input:valid:focus,
 textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
+
 fieldset:valid {
   background: var(--bg-valid);
 }
