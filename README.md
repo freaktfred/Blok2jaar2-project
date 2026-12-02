@@ -7,6 +7,19 @@
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" witdh="600">
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" witdh="600">
 we hebben dark patterns verbeterd van amazon om deze niet meer te hebben
+<img src="readme-images\WhatsApp Image 2026-12-02 at 11.07.54.jpeg" alt ="foto lijstje shortcuts" witdh="600">
+lijstje met shortcuts keybord
+
+Wat is een wireflow en wat heb je er aan?
+het is iets wat je maakt waar je kan zien dat ej verschillende wireframes hebt gemaakt achter elkaar zet en laat zien hoe je door pagina kan bewegen
+
+Wat zijn dark UX patterns? Geef drie voorbeelden...
+fomo
+automatisch aanmeldinge voor dingen die je niet wilt
+
+Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?
+dat je makkelijk door de pagina kan komen met een screen reader
+
 </details>
 <details>
 <summary>29-11</summary>
