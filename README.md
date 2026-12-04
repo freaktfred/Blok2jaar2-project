@@ -3,6 +3,11 @@
 
 </details>
 <details>
+<summary>4-12</summary>
+<img src="readme-images\4-12\Schermafbeelding 2026-12-04 094327.png" alt ="foto crazy8" witdh="600">
+ik heb de dark theme geprobeerd maar het viel weg op de achtergrond.
+</details>
+<details>
 <summary>2-12</summary>
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" witdh="600">
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" witdh="600">

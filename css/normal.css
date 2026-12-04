@@ -15,12 +15,35 @@
 
 html {
   color-scheme: light dark;
+
+  /* light-dark(licht, donker) volgt color-scheme */
+  --achtergrond: light-dark(#e61313, #3a0707);
+  --tekst: light-dark(#ffffff, #f0f0f0);
+  --film: light-dark(#111, #000);
+  --frame: light-dark(#888, #444);
+  --pagina-vlak: light-dark(rgb(219, 55, 80), rgb(110, 25, 40));
+
   --bg-invalid: rgb(255, 0, 38);
-  --bg-valid: rgb(184, 73, 0);
-  --highlight-valid: green;
+  --bg-valid: light-dark(rgb(184, 73, 0), rgb(110, 45, 0));
+  --highlight-valid: light-dark(green, #4ade80);
   --highlight-invalid: deeppink;
 }
 
+/* de radiobuttons overschrijven het systeem */
+html:has(#light-mode:checked) {
+  color-scheme: light;
+}
+
+html:has(#dark-mode:checked) {
+  color-scheme: dark;
+}
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
+}
 *,
 *::before,
 *::after {
@@ -30,7 +53,8 @@ html {
 body {
   /* font-family: "Comic Relief", system-ui; */
   overflow-x: clip;
-  background-color: #e61313;
+  background-color: var(--achtergrond);
+  color: var(--tekst);
 }
 
 img {
@@ -89,7 +113,7 @@ header {
   padding-inline-start: calc(4 * var(--u)); /* ruimte voor de rol */
   padding-inline-end: calc(12 * var(--u));
 
-  background: #111;
+  background: var(--film);
   pointer-events: none;
 
   /* gesloten: de open-plek min de afstand */
@@ -126,7 +150,7 @@ header {
 .frame {
   inline-size: calc(25 * var(--u));
   aspect-ratio: 4 / 3;
-  background: #888;
+  background: var(--frame);
 
   font-size: max(0.8rem, calc(1.1 * var(--u)));
 }
@@ -336,20 +360,20 @@ header {
   * MARK: Form
   **************************/
 
-form {
+footer form {
   max-width: 30em;
   margin-top: 10em;
 }
 
-label {
+footer label {
   display: grid;
 }
 
-label:has(input[type="checkbox"]) {
+footer label:has(input[type="checkbox"]) {
   display: flex;
 }
 
-textarea {
+footer textarea {
   field-sizing: content;
   min-height: 10lh;
   padding: 1em;
@@ -361,14 +385,14 @@ textarea {
   font: inherit;
 }
 
-fieldset {
+footer fieldset {
   border: none;
   padding: 1em;
-  background: rgb(219, 55, 80);
+  background: var(--pagina-vlak);
   margin-block-end: 1em;
 }
 
-legend {
+footer legend {
   background: inherit;
   width: 100%;
   margin: 0 -1em;
@@ -376,20 +400,20 @@ legend {
   font-weight: bold;
 }
 
-input:focus,
-textarea:focus,
-button:focus {
+footer input:focus,
+footer textarea:focus,
+footer button:focus {
   outline: 0.2em solid deeppink;
   outline-offset: 0.2em;
 }
 
-input:valid,
-textarea:valid {
+footer input:valid,
+footer textarea:valid {
   border: 1px solid var(--highlight-valid);
 }
 
-input:valid:focus,
-textarea:valid:focus {
+footer input:valid:focus,
+footer textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
 
