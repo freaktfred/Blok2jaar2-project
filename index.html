@@ -19,42 +19,49 @@
   <body>
     <header>
       <h1>Digital garden van Nyo</h1>
+      <form>
+        <fieldset>
+          <label
+            ><input
+              type="radio"
+              id="system-mode"
+              name="color-theme"
+              value="auto"
+              checked
+            />
+            Auto
+          </label>
+          <label
+            ><input
+              type="radio"
+              id="light-mode"
+              name="color-theme"
+              value="light"
+            />
+            Licht</label
+          >
+          <label
+            ><input
+              type="radio"
+              id="dark-mode"
+              name="color-theme"
+              value="dark"
+            />
+            Donker</label
+          >
+        </fieldset>
+      </form>
       <nav>
         <a href="index.html">Home</a>
         <a href="https://github.com/account/repo">Learning Log</a>
-        <form>
-          <fieldset>
-            <legend>Thema</legend>
-            <label
-              ><input
-                type="radio"
-                id="system-mode"
-                name="color-theme"
-                value="auto"
-                checked
-              />
-              Auto</label
-            >
-            <label
-              ><input
-                type="radio"
-                id="light-mode"
-                name="color-theme"
-                value="light"
-              />
-              Licht</label
-            >
-            <label
-              ><input
-                type="radio"
-                id="dark-mode"
-                name="color-theme"
-                value="dark"
-              />
-              Donker</label
-            >
-          </fieldset>
-        </form>
+        <ul class="navigatie-element">
+          <li>
+            <a href="https://github.com/account/repo">
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <h2>Lord of the Rings</h2>
+            </a>
+          </li>
+        </ul>
       </nav>
     </header>
 
@@ -66,7 +73,7 @@
             <ul class="film">
               <li class="frame">
                 <img
-                  src="images\065e6b_dd1a8624bd5b40c9848aeec671ed811b.png"
+                  src="images/065e6b_dd1a8624bd5b40c9848aeec671ed811b.png"
                   alt="Foto van gandalf"
                 />
               </li>
@@ -111,7 +118,7 @@
                 </p>
               </li>
               <li class="frame">
-                <img src="images\Frodo_29.webp" alt="Foto van frodo" />
+                <img src="images/Frodo_29.webp" alt="Foto van frodo" />
               </li>
             </ul>
 
@@ -158,13 +165,13 @@
               <svg viewBox="0 0 100 100" aria-hidden="true">
                 <title>Taxi Driver</title>
                 <path
-                  id="rol-boog-1"
+                  id="rol-boog-3"
                   d="M 20 45 A 30 30 0 0 1 80 48"
                   fill="none"
                 />
                 <text>
                   <textPath
-                    href="#rol-boog-1"
+                    href="#rol-boog-3"
                     startOffset="50%"
                     text-anchor="middle"
                   >
@@ -192,13 +199,13 @@
               <svg viewBox="0 0 100 100" aria-hidden="true">
                 <title>Taxi Driver</title>
                 <path
-                  id="rol-boog-2"
+                  id="rol-boog-4"
                   d="M 20 47 A 30 30 0 0 1 80 48"
                   fill="none"
                 />
                 <text class="tekst-filmrolrechts">
                   <textPath
-                    href="#rol-boog-2"
+                    href="#rol-boog-4"
                     startOffset="50%"
                     text-anchor="middle"
                   >
