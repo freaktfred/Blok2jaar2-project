@@ -3,6 +3,22 @@
 
 </details>
 <details>
+<summary>7-12</summary>
+-nee ik kan de lijst niet openen
+-nog niet want ik kan niet bij de kopjes komen
+<img src="readme-images\7-12\Schermafbeelding 2026-12-07 132318.png" alt ="foto crazy8" witdh="600">
+-nee dat is nog niet geberut
+-nee ze zeggen nu gewoon het kpje
+-niet echt alleen de naam van waar je naar toe gaat niet echt dat het een knop is
+
+met toetsenbord
+-je kan meeste van de knoppen bereikene met de tab toetsen
+-de volghorde kan nog wat werk hebben omdat het niet logisch is dat je begint met de kleurenthema
+-er zijn focusstats maar ze zijn heel basic
+
+- nee er is geen skip to content link
+</details>
+<details>
 <summary>4-12</summary>
 <img src="readme-images\4-12\Schermafbeelding 2026-12-04 094327.png" alt ="foto crazy8" witdh="600">
 ik heb de dark theme geprobeerd maar het viel weg op de achtergrond.
