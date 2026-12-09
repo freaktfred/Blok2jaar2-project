@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Laag_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 500 500">
+  <!-- Generator: Adobe Illustrator 29.8.11, SVG Export Plug-In . SVG Version: 2.1.1 Build 11)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #b51c1b;
+      }
+
+      .st0, .st1, .st2, .st3 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st1, .st3 {
+        stroke: #1d1d1b;
+      }
+
+      .st2 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 6px;
+      }
+
+      .st3 {
+        fill: #d91626;
+      }
+    </style>
+  </defs>
+  <rect class="st3" x="171.77" y="74.57" width="155.88" height="312.34"/>
+  <polygon class="st0" points="171.59 230.94 327.7 231.52 327.65 74.57 171.6 74.56 171.59 230.94"/>
+  <polygon class="st0" points="171.66 424.84 327.76 424.99 327.72 383.93 171.67 383.92 171.66 424.84"/>
+  <path class="st1" d="M150,50v400h200V50h-200ZM328.48,425.65h-156.96V74.35h156.96v351.29Z"/>
+  <line class="st2" x1="249.5" y1="119.2" x2="249.65" y2="175.51"/>
+  <ellipse class="st2" cx="249.71" cy="307.16" rx="31.18" ry="29.19"/>
+</svg>

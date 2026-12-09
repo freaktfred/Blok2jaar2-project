@@ -19,7 +19,7 @@ html {
   color-scheme: light dark;
 
   /* light-dark(licht, donker) volgt color-scheme */
-  --achtergrond: light-dark(#e61313, #3a0707);
+  --achtergrond: light-dark(#ca1313, #920505);
   --tekst: light-dark(#ffffff, #f0f0f0);
   --film: light-dark(#111, #000);
   --frame: light-dark(#888, #444);
@@ -31,12 +31,14 @@ html {
   --highlight-invalid: deeppink;
 
   /* de radiobuttons overschrijven het systeem */
-  &:has(#light-mode:checked) {
-    color-scheme: light;
+  &:has(#thema-wissel:checked) {
+    color-scheme: dark;
   }
 
-  &:has(#dark-mode:checked) {
-    color-scheme: dark;
+  @media (prefers-color-scheme: dark) {
+    &:has(#thema-wissel:checked) {
+      color-scheme: light;
+    }
   }
 }
 
@@ -73,48 +75,103 @@ textarea {
 **************************/
 
 header {
-  display: grid;
+  display: flex;
   gap: 0.5rem 1rem;
 
-  h1 {
-    margin: 0;
-  }
+  justify-content: space-between;
 
-  fieldset {
-    display: grid;
-    width: 1rem;
-    gap: 1rem;
-    border: none;
-    padding: 0;
+  a {
     margin: 0;
+    text-decoration: none;
+    color: var(--tekst);
+    justify-self: start;
   }
 
   /* groter scherm */
   @media (min-width: 50em) {
-    grid-template-columns: auto auto;
-    grid-template-rows: auto 1fr;
-    justify-content: start;
-    column-gap: 3rem;
-    row-gap: 0;
-    align-items: start;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto;
 
-    h1 {
+    column-gap: 2rem;
+
+    a {
       grid-column: 1;
       grid-row: 1;
     }
 
-    form {
-      grid-column: 1;
-      grid-row: 2;
-    }
-
     nav {
       grid-column: 2;
-      grid-row: 1 / span 2;
+      grid-row: 1;
+    }
+
+    form {
+      grid-column: 3;
+      grid-row: 1;
     }
   }
 }
+header form label {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
 
+  /* verborgen, maar nog wel met het toetsenbord te bedienen */
+  input {
+    position: absolute;
+    opacity: 0;
+    inline-size: 1px;
+    block-size: 1px;
+  }
+
+  img {
+    display: block;
+    inline-size: 15rem;
+    block-size: auto;
+  }
+
+  /* systeem is licht: toon de lichte knop, na het aanvinken de donkere */
+  img:last-of-type {
+    display: none;
+  }
+
+  &:has(input:checked) {
+    img:first-of-type {
+      display: none;
+    }
+
+    img:last-of-type {
+      display: block;
+    }
+  }
+
+  &:has(input:focus-visible) {
+    outline: 0.2rem solid currentColor;
+    outline-offset: 0.25rem;
+  }
+}
+
+/* systeem is donker: precies andersom */
+@media (prefers-color-scheme: dark) {
+  header form label {
+    img:first-of-type {
+      display: none;
+    }
+
+    img:last-of-type {
+      display: block;
+    }
+
+    &:has(input:checked) {
+      img:first-of-type {
+        display: block;
+      }
+
+      img:last-of-type {
+        display: none;
+      }
+    }
+  }
+}
 .navigatie-container {
   display: flex;
   gap: 3rem;
@@ -122,8 +179,12 @@ header {
   justify-content: center;
 
   a {
-    gap: 0.5rem;
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
     text-decoration: none;
     color: var(--tekst);
   }
@@ -131,12 +192,14 @@ header {
   img {
     inline-size: 10rem;
     block-size: auto;
+    filter: drop-shadow(2px 3px 4px rgba(0, 0, 0, 0.5));
   }
 
   h2 {
     font-size: 1.5rem;
     margin: 0;
     text-align: center;
+    justify-content: center;
   }
 }
 

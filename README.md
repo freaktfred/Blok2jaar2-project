@@ -3,6 +3,13 @@
 
 </details>
 <details>
+<summary>9-12</summary>
+ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch. Dit heb ik gedaan met door een switch te maken in illustrator eentje die aan staat en eentje die uit staat. wat dus simboleerd dat het licht aan en uit gaat.
+
+<h1>wat heb ik geleerd</h1>
+
+</details>
+<details>
 <summary>7-12</summary>
 -nee ik kan de lijst niet openen
 -nog niet want ik kan niet bij de kopjes komen

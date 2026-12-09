@@ -18,42 +18,10 @@
   </head>
   <body>
     <header>
-      <h1>Digital garden van Nyo</h1>
-      <form>
-        <fieldset>
-          <label
-            ><input
-              type="radio"
-              id="system-mode"
-              name="color-theme"
-              value="auto"
-              checked
-            />
-            Auto
-          </label>
-          <label
-            ><input
-              type="radio"
-              id="light-mode"
-              name="color-theme"
-              value="light"
-            />
-            Licht</label
-          >
-          <label
-            ><input
-              type="radio"
-              id="dark-mode"
-              name="color-theme"
-              value="dark"
-            />
-            Donker</label
-          >
-        </fieldset>
-      </form>
+      <h1>
+        <a href="index.html">Digital garden van Nyo</a>
+      </h1>
       <nav>
-        <a href="index.html">Home</a>
-
         <ul class="navigatie-container">
           <li>
             <a href="https://github.com/account/repo">
@@ -75,6 +43,17 @@
           </li>
         </ul>
       </nav>
+      <form>
+        <label>
+          <input
+            type="checkbox"
+            id="thema-wissel"
+            aria-label="Wissel tussen licht en donker thema"
+          />
+          <img src="images\lichtknop\lichtknop versie 1 aan.svg" alt="" />
+          <img src="images\lichtknop\lichtknop versie 1 uit.svg" alt="" />
+        </label>
+      </form>
     </header>
 
     <main>
