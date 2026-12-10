@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="jouw naam" />
+    <meta name="color-scheme" content="dark light" />
+
+    <title>Digital garden van Nyo</title>
+    <link rel="stylesheet" href="./css/normal.css" />
+
+    <!-- Voeg jouw eigen domein toe in data-page -->
+    <script
+      data-page="https://example.com"
+      src="./scripts/main.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="index.html">Digital garden van Nyo</a>
+      </h1>
+      <nav>
+        <ul class="navigatie-container">
+          <li>
+            <a
+              href="index.html"
+              aria-label="Knop naar pagina over Lord of the Rings"
+            >
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <h2>Lord of the Rings</h2>
+            </a>
+          </li>
+          <li>
+            <a
+              href="Taxidriver.html"
+              aria-label="Knop naar pagina over Taxi driver"
+            >
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <h2>Taxi driver</h2>
+            </a>
+          </li>
+          <li>
+            <a
+              href="hungergames.html"
+              aria-current="page"
+              aria-label="Knop naar pagina over Hunger games"
+            >
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <h2>Hunger games</h2>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <form>
+        <label>
+          <input
+            type="checkbox"
+            id="thema-wissel"
+            aria-label="Wissel tussen licht en donker thema"
+          />
+          <img
+            src="images\lichtknop\lichtknop versie 1 aan.svg"
+            alt="knop aan voor light dark mode"
+          />
+          <img
+            src="images\lichtknop\lichtknop versie 1 uit.svg"
+            alt="knop uit voor light dark mode"
+          />
+        </label>
+      </form>
+    </header>
+
+    <main>
+      <section class="film-groep">
+        <input class="toggle" id="toggle-taxidriver" type="checkbox" />
+        <ul>
+          <li class="film-container">
+            <ul class="film">
+              <li class="frame"></li>
+              <li class="frame">
+                <h2>Hunger Games</h2>
+                <p>
+                  Een episch fantasy-film over de strijd tussen goed en kwaad.
+                </p>
+              </li>
+              <li class="frame"></li>
+            </ul>
+
+            <label class="filmrol" for="toggle-taxidriver">
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <title>Hunger Games</title>
+                <path
+                  id="rol-boog-3"
+                  d="M 20 45 A 30 30 0 0 1 80 48"
+                  fill="none"
+                />
+                <text>
+                  <textPath
+                    href="#rol-boog-3"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    Hunger Games
+                  </textPath>
+                </text>
+              </svg>
+            </label>
+          </li>
+
+          <li class="film-container rol-rechts">
+            <ul class="film film-rechts">
+              <li class="frame"></li>
+              <li class="frame">
+                <h2>Hunger Games</h2>
+                <p>
+                  Een episch fantasy-film over de strijd tussen goed en kwaad.
+                </p>
+              </li>
+              <li class="frame"></li>
+            </ul>
+
+            <label class="filmrol filmrol-rechtslabel" for="toggle-taxidriver">
+              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <title>Hunger Games</title>
+                <path
+                  id="rol-boog-4"
+                  d="M 20 47 A 30 30 0 0 1 80 48"
+                  fill="none"
+                />
+                <text class="tekst-filmrolrechts">
+                  <textPath
+                    href="#rol-boog-4"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    Hunger Games
+                  </textPath>
+                </text>
+              </svg>
+            </label>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="cd46fefa-e36f-44d3-bc0d-607334dbf894"
+        />
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Naam
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Bericht
+            <textarea name="message" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <label>
+            <input type="checkbox" />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+          <button type="submit">Submit</button>
+        </fieldset>
+      </form>
+    </footer>
+  </body>
+</html>

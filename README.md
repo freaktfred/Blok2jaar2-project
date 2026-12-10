@@ -1,12 +1,40 @@
 <details>
 <summary>23-12</summary>
 
+<h1>Wat ik heb gedaan<h1>
+<h1>Wat ik heb geleerd<h1>
+</details>
+
+<details>
+<summary>10-12</summary>
+
+<h1>Wat ik heb gedaan<h1>
+heb 
+<h1>Wat ik heb geleerd<h1>
+-geleerd over margin inline auto en wanneer je die moet gerburiken
+dat is namelijk als de parent van een flex heeft maar je alsnog de positie van een kind wil aanpassen
 </details>
 <details>
 <summary>9-12</summary>
+<h1>Wat ik heb gedaan<h1>
+-ik heb vandaag toegevoegd dat je als je animatie uit hebt dat ej die niet ziet
+-ik heb ook de nav scalebaar gemaakt voor grote en kleinere schermen
+<h1>Wat ik heb geleerd<h1>
+-hoe clamps werken en hoe je ze kan gebruiken
+-geleerd over aria-labels dat je die kan gerbuiken voor het voorlezen met een screen reader iets anders te laten lezen
+-geleerd over aria current om aan te geven in css dat je op een bepaalde pagina bent 
+</details>
+<details>
+<summary>8-12</summary>
+<h1>Wat ik heb gedaan<h1>
 ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch. Dit heb ik gedaan met door een switch te maken in illustrator eentje die aan staat en eentje die uit staat. wat dus simboleerd dat het licht aan en uit gaat.
 
-<h1>wat heb ik geleerd</h1>
+<img src="images\lichtknop\lichtknop versie 1 aan.svg" alt ="foto crazy8" witdh="600">
+<img src="images\lichtknop\lichtknop versie 1 uit.svg" alt ="foto crazy8" witdh="600">
+<h1>Wat heb ik geleerd</h1>
+-Hoe je foto met dark en light mode kan hebben 
+-het toepassen van de grid in mijn eigen project
+-dat als je aanpassingen wil maken met een flexbox moet je het kind ook een flexbox geven om die ook aan te passen
 
 </details>
 <details>

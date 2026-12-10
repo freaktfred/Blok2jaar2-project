@@ -17,6 +17,7 @@
     ></script>
   </head>
   <body>
+    <a href="#inhoud">Ga naar de inhoud</a>
     <header>
       <h1>
         <a href="index.html">Digital garden van Nyo</a>
@@ -24,41 +25,62 @@
       <nav>
         <ul class="navigatie-container">
           <li>
-            <a href="https://github.com/account/repo">
+            <a
+              href="index.html"
+              aria-current="page"
+              aria-label="Knop naar pagina over Lord of the Rings"
+            >
               <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
               <h2>Lord of the Rings</h2>
             </a>
           </li>
           <li>
-            <a href="https://github.com/account/repo">
+            <a
+              href="Taxidriver.html"
+              aria-label="Knop naar pagina over Taxi driver"
+            >
               <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
               <h2>Taxi driver</h2>
             </a>
           </li>
           <li>
-            <a href="https://github.com/account/repo">
+            <a
+              href="hungergames.html"
+              aria-label="Knop naar pagina over Hunger games"
+            >
               <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
               <h2>Hunger games</h2>
             </a>
           </li>
         </ul>
       </nav>
-      <form>
+      <form class="lichtknop">
         <label>
           <input
             type="checkbox"
             id="thema-wissel"
             aria-label="Wissel tussen licht en donker thema"
           />
-          <img src="images\lichtknop\lichtknop versie 1 aan.svg" alt="" />
-          <img src="images\lichtknop\lichtknop versie 1 uit.svg" alt="" />
+          <img
+            src="images\lichtknop\lichtknop versie 1 aan.svg"
+            alt="knop aan voor light dark mode"
+          />
+          <img
+            src="images\lichtknop\lichtknop versie 1 uit.svg"
+            alt="knop uit voor light dark mode"
+          />
         </label>
       </form>
     </header>
 
-    <main>
+    <main id="inhoud">
       <section class="film-groep">
-        <input class="toggle" id="toggle-lordrings" type="checkbox" />
+        <input
+          class="toggle"
+          id="toggle-lordrings"
+          type="checkbox"
+          aria-label="knop om de informatie over Lord of the Rings te openen "
+        />
         <ul>
           <li class="film-container">
             <ul class="film">
@@ -136,78 +158,6 @@
           </li>
         </ul>
       </section>
-      <section class="film-groep">
-        <input class="toggle" id="toggle-taxidriver" type="checkbox" />
-        <ul>
-          <li class="film-container">
-            <ul class="film">
-              <li class="frame"></li>
-              <li class="frame">
-                <h2>Taxi Driver</h2>
-                <p>
-                  Een episch fantasy-film over de strijd tussen goed en kwaad.
-                </p>
-              </li>
-              <li class="frame"></li>
-            </ul>
-
-            <label class="filmrol" for="toggle-taxidriver">
-              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <title>Taxi Driver</title>
-                <path
-                  id="rol-boog-3"
-                  d="M 20 45 A 30 30 0 0 1 80 48"
-                  fill="none"
-                />
-                <text>
-                  <textPath
-                    href="#rol-boog-3"
-                    startOffset="50%"
-                    text-anchor="middle"
-                  >
-                    Taxi Driver
-                  </textPath>
-                </text>
-              </svg>
-            </label>
-          </li>
-
-          <li class="film-container rol-rechts">
-            <ul class="film film-rechts">
-              <li class="frame"></li>
-              <li class="frame">
-                <h2>Taxi Driver</h2>
-                <p>
-                  Een episch fantasy-film over de strijd tussen goed en kwaad.
-                </p>
-              </li>
-              <li class="frame"></li>
-            </ul>
-
-            <label class="filmrol filmrol-rechtslabel" for="toggle-taxidriver">
-              <img src="images/filmrol-versie-5.svg" alt="Filmrol" />
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <title>Taxi Driver</title>
-                <path
-                  id="rol-boog-4"
-                  d="M 20 47 A 30 30 0 0 1 80 48"
-                  fill="none"
-                />
-                <text class="tekst-filmrolrechts">
-                  <textPath
-                    href="#rol-boog-4"
-                    startOffset="50%"
-                    text-anchor="middle"
-                  >
-                    Taxi Driver
-                  </textPath>
-                </text>
-              </svg>
-            </label>
-          </li>
-        </ul>
-      </section>
     </main>
     <footer>
       <form action="https://api.web3forms.com/submit" method="POST">
@@ -235,8 +185,8 @@
         <fieldset>
           <label>
             <input type="checkbox" />
-            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
-            maar wil voor welke prijs dan ook, voor altijd.
+            Ik ga er mee akkoord dat je al mijn gegevens worden gedeelt met de
+            eigenaar van deze website.
           </label>
           <label>
             <input type="checkbox" checked />
