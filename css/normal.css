@@ -13,12 +13,9 @@
 * MARK: Algemene styling
 **************************/
 
-/* bron voor de nesting-syntax: MDN, "Using CSS nesting" */
-
 html {
   color-scheme: light dark;
 
-  /* light-dark(licht, donker) volgt color-scheme */
   --achtergrond: light-dark(#ca1313, #920505);
   --tekst: light-dark(#ffffff, #f0f0f0);
   --film: light-dark(#111, #000);
@@ -30,7 +27,6 @@ html {
   --highlight-valid: light-dark(green, #4ade80);
   --highlight-invalid: deeppink;
 
-  /* de radiobuttons overschrijven het systeem */
   &:has(#thema-wissel:checked) {
     color-scheme: dark;
   }
@@ -58,10 +54,12 @@ html {
 }
 
 body {
-  /* font-family: "Comic Relief", system-ui; */
   overflow-x: clip;
   background-color: var(--achtergrond);
   color: var(--tekst);
+}
+main {
+  margin-top: 2em;
 }
 
 img {
@@ -90,10 +88,10 @@ body > a:first-child {
   background: var(--pagina-vlak);
   color: var(--tekst);
   outline: 0.2em solid deeppink;
-  translate: 0 -200%; /* buiten beeld */
+  translate: 0 -200%;
 
   &:focus {
-    translate: 0 0; /* in beeld bij Tab */
+    translate: 0 0;
   }
 }
 /**************************
@@ -101,16 +99,19 @@ body > a:first-child {
 **************************/
 
 header {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "titel knop"
+    "nav   nav";
   align-items: center;
-  justify-content: start;
-  flex-wrap: wrap;
   gap: clamp(0.5rem, 2vw, 2rem);
   padding: 1rem;
 
   h1 {
     margin: 0;
-    font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+    grid-area: titel;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
   }
 
   a {
@@ -123,18 +124,18 @@ header {
     pointer-events: none;
   }
   nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
+    grid-area: nav;
+    justify-self: center;
     gap: clamp(0.5rem, 2vw, 2rem);
   }
 
-  /* groter scherm */
-  @media (min-width: 50em) {
-    grid-template-columns: auto 1fr auto;
-    grid-template-rows: auto;
-
-    /* column-gap: 1rem; */
+  @media (min-width: 70em) {
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-areas: "titel nav knop";
+  }
+  form {
+    grid-area: knop;
+    justify-self: end;
   }
 }
 header form label {
@@ -142,7 +143,6 @@ header form label {
   display: inline-block;
   cursor: pointer;
 
-  /* verborgen, maar nog wel met het toetsenbord te bedienen */
   input {
     position: absolute;
     opacity: 0;
@@ -156,7 +156,6 @@ header form label {
     block-size: auto;
   }
 
-  /* systeem is licht: toon de lichte knop, na het aanvinken de donkere */
   img:last-of-type {
     display: none;
   }
@@ -177,7 +176,6 @@ header form label {
   }
 }
 
-/* systeem is donker: precies andersom */
 @media (prefers-color-scheme: dark) {
   header form label {
     img:first-of-type {
@@ -205,6 +203,7 @@ header form label {
   gap: clamp(0.5rem, 3vw, 3rem);
   align-items: center;
   justify-content: center;
+  margin-inline-start: auto;
 
   a {
     display: flex;
@@ -216,7 +215,7 @@ header form label {
   }
 
   img {
-    inline-size: clamp(5rem, 12vw, 11rem); /* min < voorkeur < max */
+    inline-size: clamp(5rem, 12vw, 11rem);
     block-size: auto;
     filter: drop-shadow(0.15em 0.2em 0.25em rgb(0 0 0 / 0.5));
   }
@@ -231,25 +230,21 @@ header form label {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  margin-inline-start: auto; /* pakt alle lege ruimte links van de knop */
+  margin-inline-start: auto;
 }
 /**************************
 * MARK: Rol
 **************************/
 
 .film-container {
-  position: relative; /* de film positioneert t.o.v. dit item */
+  position: relative;
   margin-block-end: calc(-0.3 * var(--rolbreedte));
 
-  /* dit is de enige plek waar je de grootte instelt */
   --rolbreedte: clamp(15rem, 45vw, 60rem);
 
-  /* alles hieronder is hiervan afgeleid */
   --u: calc(var(--rolbreedte) / 40);
-  --afstand: calc(var(--rolbreedte) * 2); /* = 200% van de rol */
-  --uitschuiving: calc(
-    var(--rolbreedte) * 0.25
-  ); /* hoever de rol buiten beeld staat */
+  --afstand: calc(var(--rolbreedte) * 2);
+  --uitschuiving: calc(var(--rolbreedte) * 0.25);
 }
 
 /**************************
@@ -267,7 +262,7 @@ header form label {
   gap: calc(0.75 * var(--u));
   inline-size: max-content;
   padding-block: calc(4 * var(--u));
-  padding-inline-start: calc(4 * var(--u)); /* ruimte voor de rol */
+  padding-inline-start: calc(4 * var(--u));
   padding-inline-end: calc(12 * var(--u));
 
   background: var(--film);
@@ -277,7 +272,6 @@ header form label {
   translate: calc(0.2 * var(--rolbreedte) - var(--afstand)) -50%;
   transition: translate 1.2s ease;
 
-  /* perforatiegaatjes */
   &::before,
   &::after {
     content: "";
@@ -303,14 +297,12 @@ header form label {
     inset-block-end: 0;
   }
 
-  /* de film van de rol aan de rechterkant (gespiegeld) */
   .rol-rechts & {
     inset-inline-end: 0;
     margin-inline: 0 calc(-1 * var(--uitschuiving));
     padding-inline-start: calc(12 * var(--u));
     padding-inline-end: calc(2 * var(--u));
 
-    /* gesloten: de open-plek plus de afstand, naar rechts */
     translate: calc(-0.2 * var(--rolbreedte) + var(--afstand)) -50%;
   }
 }
@@ -337,7 +329,7 @@ header form label {
 **************************/
 
 .filmrol {
-  position: relative; /* nodig voor z-index */
+  position: relative;
   z-index: 2;
 
   margin-inline-start: calc(-1 * var(--uitschuiving));
@@ -353,7 +345,7 @@ header form label {
     filter 0.3s ease;
 
   & > * {
-    grid-area: 1 / 1; /* img en svg over elkaar */
+    grid-area: 1 / 1;
   }
 
   img,
@@ -367,15 +359,15 @@ header form label {
   }
 
   svg {
-    pointer-events: none; /* klik gaat door naar het label */
-    z-index: 1; /* de titel ligt boven de afbeelding en de gloed */
+    pointer-events: none;
+    z-index: 1;
   }
 
   text {
-    font-size: 0.4rem; /* schaalt mee met de viewBox */
+    font-size: 0.4rem;
     fill: #000;
     transform: rotate(30deg);
-    transform-origin: 50px 50px; /* middelpunt van de viewBox */
+    transform-origin: 50px 50px;
   }
 
   /* de pijl */
@@ -395,13 +387,12 @@ header form label {
     transition: opacity 0.2s ease 0.5s;
   }
 
-  /* hover en klikken */
   &:hover {
     scale: 1.05;
     filter: brightness(1.15) drop-shadow(0 0 0.75rem #fff8);
 
     img {
-      animation: none; /* de puls stopt bij hover */
+      animation: none;
     }
   }
 
@@ -409,7 +400,6 @@ header form label {
     scale: 0.95;
   }
 
-  /* de rol aan de rechterkant (gespiegeld) */
   .rol-rechts & {
     margin-inline: auto calc(-1 * var(--uitschuiving));
   }
@@ -419,8 +409,8 @@ header form label {
   }
 
   .rol-rechts &::after {
-    justify-self: start; /* links in plaats van rechts */
-    rotate: -135deg; /* wijst naar links */
+    justify-self: start;
+    rotate: -135deg;
     animation-name: wijs-links;
   }
 
@@ -442,7 +432,6 @@ header form label {
   }
 }
 
-/* @keyframes kun je niet nesten */
 @keyframes puls {
   0%,
   100% {
@@ -465,7 +454,6 @@ header form label {
   }
 }
 
-/* verborgen checkbox, wel bereikbaar met het toetsenbord */
 .toggle {
   position: fixed;
   inset-block-start: 0;
@@ -490,16 +478,17 @@ header form label {
 }
 main:not(:target) .film-groep:has(.toggle:checked),
 main:target .film-groep:not(:has(.toggle:checked)) {
+  scroll-behavior: smooth;
   .film {
     translate: calc(0.2 * var(--rolbreedte)) -50%;
   }
 
   .filmrol {
-    translate: 200% 0; /* = --afstand */
+    translate: 200% 0;
     rotate: 180deg;
 
     img {
-      animation: none; /* de puls stopt als de film open is */
+      animation: none;
     }
 
     &::after {
@@ -535,11 +524,11 @@ footer {
 
     &:has(input[type="checkbox"]) {
       display: flex;
-      align-items: flex-start; /* niet meer uitrekken */
-      gap: 0.5em; /* ruimte tussen checkbox en tekst */
+      align-items: flex-start;
+      gap: 0.5em;
 
       input {
-        flex-shrink: 0; /* checkbox niet laten samendrukken */
+        flex-shrink: 0;
       }
     }
   }
@@ -564,6 +553,7 @@ footer {
 
   legend {
     background: inherit;
+    box-sizing: content-box;
     width: 100%;
     margin: 0 -1em;
     padding: 0.5em 1em 0;

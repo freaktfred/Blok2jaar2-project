@@ -4,7 +4,16 @@
 <h1>Wat ik heb gedaan</h1>
 <h1>Wat ik heb geleerd</h1>
 </details>
+<details>
+<summary>11-12</summary>
 
+<h1>Wat ik heb gedaan</h1>
+<img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" witdh="600">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.58.jpeg" alt ="foto tekenopdracht" witdh="600">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.59.jpeg" alt ="foto tekenopdracht" witdh="600">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.33.07.jpeg" alt ="foto tekenopdracht" witdh="600">
+<h1>Wat ik heb geleerd</h1>
+</details>
 <details>
 <summary>10-12</summary>
 
@@ -39,6 +48,9 @@ ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch
 </details>
 <details>
 <summary>7-12</summary>
+<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.43.jpeg" alt ="foto bi weekly -02" witdh="600">
+<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.44.jpeg" alt ="foto bi weekly -02" witdh="600">
+
 -nee ik kan de lijst niet openen
 -nog niet want ik kan niet bij de kopjes komen
 <img src="readme-images\7-12\Schermafbeelding 2026-12-07 132318.png" alt ="foto crazy8" witdh="600">
