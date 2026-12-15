@@ -4,9 +4,25 @@
 <h1>Wat ik heb gedaan</h1>
 <h1>Wat ik heb geleerd</h1>
 </details>
-
 <details>
-<summary>14-12</summary>
+<summary>15-12 liedje pagina gemaakt</summary>
+
+<h1>Wat ik heb gedaan</h1>
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164308.png" alt ="screenshotwerk" witdh="400">
+
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171143.png" alt ="screenshotwerk" witdh="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171152.png" alt ="screenshotwerk" witdh="400">
+Ik heb met schetsen die ik gister heb gemaakt een eerste versie gemaakt van het liedje pagina hier heb ik bijna alle code die we gister geleerd hadden gebruikt en weer de cirkel die ik eerder had gebruikt voor mijn film rol om de teskt in een rondje te zetten.
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 165346.png" alt ="screenshotwerk" witdh="400">
+ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug kan
+<h1>Wat ik heb geleerd</h1>
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164710.png" alt ="screenshotwerk" witdh="400">
+-ik heb geleerd over margin-inline en dat het bijna altijd beter is om te gebruiken 
+-ik heb ook geleerd dat je cirkel kleiner kan maken daar mee en niet de getalen hoef aan te passen
+-en hoe je line-heigt kan gerbuiken
+</details>
+<details>
+<summary>14-12 intro liedjepagina</summary>
 
 <h1>Wat ik heb gedaan</h1>
 <img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.20.jpeg" alt ="foto tekenopdracht" witdh="400">

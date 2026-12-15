@@ -1,0 +1,69 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("../fonts/SeraphsVF.woff2") format("woff2");
+}
+/* MARK: items */
+body {
+  font-family: "Seraphs";
+  margin-top: 3rem;
+  background-color: lightblue;
+}
+.button-liedjepagina {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  margin-left: 1rem;
+}
+h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 0;
+}
+p {
+  font-size: 1.5rem;
+  text-align: center;
+}
+.regel-1 {
+  line-height: 5rem;
+}
+.regel-1-span {
+  font-size: 3rem;
+}
+.regel-2 {
+  line-height: 3rem;
+  margin-bottom: 1rem;
+}
+.regel-3-container {
+  margin-top: 4em;
+  line-height: 0.5rem;
+}
+.happen {
+  position: absolute;
+  font-size: 4rem;
+  right: 6.5em;
+  top: 5em;
+}
+body > svg {
+  inline-size: 15em;
+  block-size: 15em;
+  display: block;
+  margin-inline: auto;
+}
+.regel-6 {
+  background-color: black;
+  inline-size: fit-content;
+  margin-inline: auto;
+  padding: 0 1rem 0 1rem;
+  color: white;
+}
+.regel-7 {
+  letter-spacing: 1rem;
+}
+.regel-8 {
+  opacity: 0.3;
+}

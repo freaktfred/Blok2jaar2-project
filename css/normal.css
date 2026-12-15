@@ -16,16 +16,18 @@
 html {
   color-scheme: light dark;
 
-  --achtergrond: light-dark(#ca1313, #920505);
-  --tekst: light-dark(#ffffff, #f0f0f0);
+  --achtergrond: light-dark(#b3121c, #1c0709);
+  --tekst: light-dark(#fff8ec, #f5ecd9);
+  --pagina-vlak: light-dark(
+    #7a0c13,
+    #3a0f14
+  ); /* donkerder dan de achtergrond */
   --film: light-dark(#111, #000);
-  --frame: light-dark(#888, #444);
-  --pagina-vlak: light-dark(rgb(219, 55, 80), rgb(110, 25, 40));
+  --frame: light-dark(#4a4040, #2b2224);
 
-  --bg-invalid: rgb(255, 0, 38);
-  --bg-valid: light-dark(rgb(184, 73, 0), rgb(110, 45, 0));
-  --highlight-valid: light-dark(green, #4ade80);
-  --highlight-invalid: deeppink;
+  --accent: light-dark(#ffc83d, #f2b632); /* goud */
+  --bg-valid: light-dark(#1f6b3a, #14442a); /* groen = goed */
+  --highlight-valid: light-dark(#8df0a8, #4ade80);
 
   &:has(#thema-wissel:checked) {
     color-scheme: dark;
@@ -34,6 +36,23 @@ html {
   @media (prefers-color-scheme: dark) {
     &:has(#thema-wissel:checked) {
       color-scheme: light;
+    }
+  }
+  --rol-helderheid: 1;
+  --puls-kleur: rgb(255 255 255 / 0.75);
+
+  &:has(#thema-wissel:checked) {
+    --rol-helderheid: 0.9;
+    --puls-kleur: rgb(255 255 255 / 0.35);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    --rol-helderheid: 0.9;
+    --puls-kleur: rgb(255 255 255 / 0.35);
+
+    &:has(#thema-wissel:checked) {
+      --rol-helderheid: 1;
+      --puls-kleur: rgb(255 255 255 / 0.75);
     }
   }
 }
@@ -355,6 +374,7 @@ header form label {
   }
 
   img {
+    filter: brightness(var(--rol-helderheid));
     animation: puls 2.5s ease-in-out infinite;
   }
 
@@ -389,7 +409,7 @@ header form label {
 
   &:hover {
     scale: 1.05;
-    filter: brightness(1.15) drop-shadow(0 0 0.75rem #fff8);
+    filter: brightness(1.15) drop-shadow(0 0 0.75rem var(--puls-kleur));
 
     img {
       animation: none;
@@ -435,10 +455,11 @@ header form label {
 @keyframes puls {
   0%,
   100% {
-    filter: drop-shadow(0 0 0 #fff0);
+    filter: brightness(var(--rol-helderheid)) drop-shadow(0 0 0 transparent);
   }
   50% {
-    filter: drop-shadow(0 0 1.5rem rgba(255, 255, 255, 0.75));
+    filter: brightness(var(--rol-helderheid))
+      drop-shadow(0 0 1.5rem var(--puls-kleur));
   }
 }
 
@@ -514,6 +535,14 @@ main:target .film-groep:not(:has(.toggle:checked)) {
 **************************/
 
 footer {
+  display: grid;
+  gap: 1em;
+  align-items: end;
+
+  @media (min-width: 50em) {
+    grid-template-columns: minmax(0, 30em) auto;
+    justify-content: space-between;
+  }
   form {
     max-width: 30em;
     margin-top: 10em;
@@ -537,7 +566,7 @@ footer {
     field-sizing: content;
     min-height: 10lh;
     padding: 1em;
-    caret-color: deeppink;
+    caret-color: var(--accent);
   }
 
   fieldset {
@@ -564,8 +593,7 @@ footer {
   textarea,
   button {
     &:focus {
-      outline: 0.2em solid deeppink;
-      /* outline-offset: 0.2em; */
+      outline: 0.2em solid var(--accent);
     }
   }
 
@@ -577,6 +605,20 @@ footer {
       &:focus {
         outline: 0.1em solid var(--highlight-valid);
       }
+    }
+  }
+  .button-container-liedjepagina {
+    justify-self: end;
+    background-color: #530505;
+
+    .button-liedjepagina {
+      display: block; /* padding en marge werken dan goed */
+      font-size: 1.2rem; /* kleiner dan de 1.5rem van nu */
+      margin: 0.5em; /* kleiner dan de 1em van nu */
+      background-color: white;
+      color: black;
+      text-decoration: none;
+      padding: 0.5em 1em;
     }
   }
 }
