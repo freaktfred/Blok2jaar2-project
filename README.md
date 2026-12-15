@@ -4,14 +4,55 @@
 <h1>Wat ik heb gedaan</h1>
 <h1>Wat ik heb geleerd</h1>
 </details>
+
+<details>
+<summary>14-12</summary>
+
+<h1>Wat ik heb gedaan</h1>
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.20.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.21.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.22.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.24.jpeg" alt ="foto tekenopdracht" witdh="400">
+Feedback lianne: zij vond tekening 2 mooi door de springende letters en heriachie en het cirkeltje intersant
+nummer 8 de essentie van het nummer en de gedraaide letters hebben persoonlijkheid elke letter op zich zlef
+<h1>Wat ik heb geleerd</h1>
+
+<h1>check out</h1>
+1 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
+Kerning: de ruimte tussen twee specifieke letters
+Tracking: de ruimte tussen alle letters in een woord of tekst
+Leading : de ruimte tussen regels
+Flush-left: links uitgelijnd
+Flush-right: rechts uigelijd
+centerd: gecentreed
+justified: bijde kanten zijn recht
+Indent: de eerste regel van een alinea begint verder naar rechts dan de rest.
+Outdent : de eerste regel springt juist naar links uit
+Modular scale: dat  lettergroottes die steeds met dezelfde verhouding groeit 
+Movable type:
+
+Vijf soorten contrast:
+Grootte
+Gewicht
+Vorm
+Kleur/waarde
+Richting
+
+Spatial tension: de spanning die ontstaat door de plaatsing en de ruimte tussen elementen.
+2 Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+ik vind het mooi
+3 Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+plaatsing daar kun je de meeste hirachie mee aanbrengen
+
+</details>
 <details>
 <summary>11-12</summary>
 
 <h1>Wat ik heb gedaan</h1>
-<img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" witdh="600">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.58.jpeg" alt ="foto tekenopdracht" witdh="600">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.59.jpeg" alt ="foto tekenopdracht" witdh="600">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.33.07.jpeg" alt ="foto tekenopdracht" witdh="600">
+<img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" witdh="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.58.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.59.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.33.07.jpeg" alt ="foto tekenopdracht" witdh="400">
 <h1>Wat ik heb geleerd</h1>
 </details>
 <details>

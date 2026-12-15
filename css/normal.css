@@ -243,7 +243,7 @@ header form label {
   --rolbreedte: clamp(15rem, 45vw, 60rem);
 
   --u: calc(var(--rolbreedte) / 40);
-  --afstand: calc(var(--rolbreedte) * 2);
+  --afstand: calc(var(--rolbreedte) * 2.1);
   --uitschuiving: calc(var(--rolbreedte) * 0.25);
 }
 
@@ -269,7 +269,7 @@ header form label {
   pointer-events: none;
 
   /* gesloten: de open-plek min de afstand */
-  translate: calc(0.2 * var(--rolbreedte) - var(--afstand)) -50%;
+  translate: calc(0.5 * var(--rolbreedte) - 100%) -50%;
   transition: translate 1.2s ease;
 
   &::before,
@@ -303,7 +303,7 @@ header form label {
     padding-inline-start: calc(12 * var(--u));
     padding-inline-end: calc(2 * var(--u));
 
-    translate: calc(-0.2 * var(--rolbreedte) + var(--afstand)) -50%;
+    translate: calc(100% - 0.5 * var(--rolbreedte)) -50%;
   }
 }
 
@@ -480,7 +480,7 @@ main:not(:target) .film-groep:has(.toggle:checked),
 main:target .film-groep:not(:has(.toggle:checked)) {
   scroll-behavior: smooth;
   .film {
-    translate: calc(0.2 * var(--rolbreedte)) -50%;
+    translate: calc(0.5 * var(--rolbreedte) + var(--afstand) - 100%) -50%;
   }
 
   .filmrol {
@@ -499,7 +499,7 @@ main:target .film-groep:not(:has(.toggle:checked)) {
 
   .rol-rechts {
     .film {
-      translate: calc(-0.2 * var(--rolbreedte)) -50%;
+      translate: calc(100% - 0.5 * var(--rolbreedte) - var(--afstand)) -50%;
     }
 
     .filmrol {
