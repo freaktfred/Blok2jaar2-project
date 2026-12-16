@@ -42,12 +42,12 @@ html {
   --puls-kleur: rgb(255 255 255 / 0.75);
 
   &:has(#thema-wissel:checked) {
-    --rol-helderheid: 0.9;
+    --rol-helderheid: 0.85;
     --puls-kleur: rgb(255 255 255 / 0.35);
   }
 
   @media (prefers-color-scheme: dark) {
-    --rol-helderheid: 0.9;
+    --rol-helderheid: 0.85;
     --puls-kleur: rgb(255 255 255 / 0.35);
 
     &:has(#thema-wissel:checked) {
@@ -607,18 +607,16 @@ footer {
       }
     }
   }
-  .button-container-liedjepagina {
-    justify-self: end;
-    background-color: #530505;
 
-    .button-liedjepagina {
-      display: block; /* padding en marge werken dan goed */
-      font-size: 1.2rem; /* kleiner dan de 1.5rem van nu */
-      margin: 0.5em; /* kleiner dan de 1em van nu */
-      background-color: white;
-      color: black;
-      text-decoration: none;
-      padding: 0.5em 1em;
-    }
+  .button-liedjepagina {
+    display: block;
+    font-size: 1.2rem;
+    margin: 0.5em;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    padding: 0.5em 1em;
+    justify-self: end;
+    border: 0.8em solid #530505;
   }
 }

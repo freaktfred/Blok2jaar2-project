@@ -4,6 +4,17 @@
 <h1>Wat ik heb gedaan</h1>
 <h1>Wat ik heb geleerd</h1>
 </details>
+
+<details>
+<summary>16-12</summary>
+
+<h1>Wat ik heb gedaan</h1>
+feedback Diederick: je hebt nu geëxperimenteerd nu moet er nog samenhang komen tussen de woorden.
+-Ik heb ook de div verwijderd voor de knop omdat dit niet nodig was en dit gewoon kon doen zonder het en met een border
+feedback Lianne: ik zou de tekst waar ze de woorden langer uitspreken ook langer uitspreiden met letterspacing.
+
+<h1>Wat ik heb geleerd</h1>
+</details>
 <details>
 <summary>15-12 liedje pagina gemaakt</summary>
 
@@ -12,13 +23,13 @@
 
 <img src="readme-images\15-12\Schermafbeelding 2026-12-15 171143.png" alt ="screenshotwerk" witdh="400">
 <img src="readme-images\15-12\Schermafbeelding 2026-12-15 171152.png" alt ="screenshotwerk" witdh="400">
-Ik heb met schetsen die ik gister heb gemaakt een eerste versie gemaakt van het liedje pagina hier heb ik bijna alle code die we gister geleerd hadden gebruikt en weer de cirkel die ik eerder had gebruikt voor mijn film rol om de teskt in een rondje te zetten.
+Ik heb met schetsen die ik gister heb gemaakt een eerste versie gemaakt van het liedje pagina hier heb ik bijna alle code die we gister geleerd hadden gebruikt en weer de cirkel die ik eerder had gebruikt voor mijn film rol om de tekst in een rondje te zetten.
 <img src="readme-images\15-12\Schermafbeelding 2026-12-15 165346.png" alt ="screenshotwerk" witdh="400">
 ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug kan
 <h1>Wat ik heb geleerd</h1>
 <img src="readme-images\15-12\Schermafbeelding 2026-12-15 164710.png" alt ="screenshotwerk" witdh="400">
 -ik heb geleerd over margin-inline en dat het bijna altijd beter is om te gebruiken 
--ik heb ook geleerd dat je cirkel kleiner kan maken daar mee en niet de getalen hoef aan te passen
+-ik heb ook geleerd dat je cirkel kleiner kan maken daar mee en niet de getallen hoef aan te passen
 -en hoe je line-heigt kan gerbuiken
 </details>
 <details>
@@ -32,7 +43,7 @@ ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug k
 Feedback lianne: zij vond tekening 2 mooi door de springende letters en heriachie en het cirkeltje intersant
 nummer 8 de essentie van het nummer en de gedraaide letters hebben persoonlijkheid elke letter op zich zlef
 <h1>Wat ik heb geleerd</h1>
-
+-Over de verschillende code stukken in css die je kan gebruiken om tekst te bewerken 
 <h1>check out</h1>
 1 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
 Kerning: de ruimte tussen twee specifieke letters
@@ -117,7 +128,7 @@ ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch
 
 met toetsenbord
 -je kan meeste van de knoppen bereikene met de tab toetsen
--de volghorde kan nog wat werk hebben omdat het niet logisch is dat je begint met de kleurenthema
+-de volgorde kan nog wat werk hebben omdat het niet logisch is dat je begint met de kleurenthema
 -er zijn focusstats maar ze zijn heel basic
 
 - nee er is geen skip to content link
@@ -140,12 +151,13 @@ het is iets wat je maakt waar je kan zien dat ej verschillende wireframes hebt g
 
 Wat zijn dark UX patterns? Geef drie voorbeelden...
 fomo
-automatisch aanmeldinge voor dingen die je niet wilt
+automatisch aanmeldingen voor dingen die je niet wilt
 
 Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?
 dat je makkelijk door de pagina kan komen met een screen reader
 
 </details>
+
 <details>
 <summary>29-11</summary>
 
@@ -223,7 +235,7 @@ Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen o
 lange zinnen die niet responsif zijn
 
 Vertel welke volgende stap je neemt om je website responsive te maken.
-ik ga proberen om het klikbaar t emaken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groote scherm werkt
+ik ga proberen om het klikbaar te maken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groote scherm werkt
 
 Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
 geen idee hier moet ik nog naar kijken

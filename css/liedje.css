@@ -7,7 +7,7 @@
 body {
   font-family: "Seraphs";
   margin-top: 3rem;
-  background-color: lightblue;
+  /* background-color: lightblue; */
 }
 .button-liedjepagina {
   display: inline-block;
@@ -21,8 +21,8 @@ body {
 }
 h1 {
   font-size: 2.5rem;
-  text-align: center;
-  margin-top: 0;
+  text-align: right;
+  margin-top: -1em;
 }
 p {
   font-size: 1.5rem;
@@ -31,8 +31,10 @@ p {
 .regel-1 {
   line-height: 5rem;
 }
-.regel-1-span {
-  font-size: 3rem;
+
+.leterspace {
+  letter-spacing: 1.5rem;
+  margin-left: 1rem;
 }
 .regel-2 {
   line-height: 3rem;
@@ -46,7 +48,7 @@ p {
   position: absolute;
   font-size: 4rem;
   right: 6.5em;
-  top: 5em;
+  top: 4.5em;
 }
 body > svg {
   inline-size: 15em;
