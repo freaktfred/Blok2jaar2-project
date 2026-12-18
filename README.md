@@ -14,6 +14,19 @@ feedback Diederick: je hebt nu geëxperimenteerd nu moet er nog samenhang komen 
 feedback Lianne: ik zou de tekst waar ze de woorden langer uitspreken ook langer uitspreiden met letterspacing.
 
 <h1>Wat ik heb geleerd</h1>
+
+<h1>check out</h1>
+1 Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+-om orde toe te voegen aan je ontwerp en zodat de gebruiker de route makkelijker kan volgen die de ontwerper heeft bedoelt
+
+2 Noem drie manieren om chaos in je ontwerp te voorkomen.
+hiërarchie
+contrast
+cohenrentie
+
+3 Hoeveel gekkigheid moet er in je werk zitten?
+genoeg om de gebruiker te intreseren
+
 </details>
 <details>
 <summary>15-12 liedje pagina gemaakt</summary>
@@ -30,7 +43,7 @@ ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug k
 <img src="readme-images\15-12\Schermafbeelding 2026-12-15 164710.png" alt ="screenshotwerk" witdh="400">
 -ik heb geleerd over margin-inline en dat het bijna altijd beter is om te gebruiken 
 -ik heb ook geleerd dat je cirkel kleiner kan maken daar mee en niet de getallen hoef aan te passen
--en hoe je line-heigt kan gerbuiken
+-en hoe je line-height kan gebruiken
 </details>
 <details>
 <summary>14-12 intro liedjepagina</summary>
@@ -40,8 +53,8 @@ ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug k
 <img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.21.jpeg" alt ="foto tekenopdracht" witdh="400">
 <img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.22.jpeg" alt ="foto tekenopdracht" witdh="400">
 <img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.24.jpeg" alt ="foto tekenopdracht" witdh="400">
-Feedback lianne: zij vond tekening 2 mooi door de springende letters en heriachie en het cirkeltje intersant
-nummer 8 de essentie van het nummer en de gedraaide letters hebben persoonlijkheid elke letter op zich zlef
+Feedback lianne: zij vond tekening 2 mooi door de springende letters en hiërarchie en het cirkeltje interesant
+nummer 8 de essentie van het nummer en de gedraaide letters hebben persoonlijkheid elke letter op zich zelf
 <h1>Wat ik heb geleerd</h1>
 -Over de verschillende code stukken in css die je kan gebruiken om tekst te bewerken 
 <h1>check out</h1>
@@ -50,9 +63,9 @@ Kerning: de ruimte tussen twee specifieke letters
 Tracking: de ruimte tussen alle letters in een woord of tekst
 Leading : de ruimte tussen regels
 Flush-left: links uitgelijnd
-Flush-right: rechts uigelijd
+Flush-right: rechts uigelijnd
 centerd: gecentreed
-justified: bijde kanten zijn recht
+justified: beide kanten zijn recht
 Indent: de eerste regel van een alinea begint verder naar rechts dan de rest.
 Outdent : de eerste regel springt juist naar links uit
 Modular scale: dat  lettergroottes die steeds met dezelfde verhouding groeit 
@@ -69,7 +82,7 @@ Spatial tension: de spanning die ontstaat door de plaatsing en de ruimte tussen 
 2 Wat is jouw ideale regellengte (measure)? Leg uit waarom.
 ik vind het mooi
 3 Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
-plaatsing daar kun je de meeste hirachie mee aanbrengen
+plaatsing daar kun je de meeste hiërarchie mee aanbrengen
 
 </details>
 <details>
@@ -88,7 +101,7 @@ plaatsing daar kun je de meeste hirachie mee aanbrengen
 <h1>Wat ik heb gedaan</h1>
 heb 
 <h1>Wat ik heb geleerd</h1>
--geleerd over margin inline auto en wanneer je die moet gerburiken
+-geleerd over margin inline auto en wanneer je die moet gerbruiken
 dat is namelijk als de parent van een flex heeft maar je alsnog de positie van een kind wil aanpassen
 </details>
 <details>
@@ -98,7 +111,7 @@ dat is namelijk als de parent van een flex heeft maar je alsnog de positie van e
 -ik heb ook de nav scalebaar gemaakt voor grote en kleinere schermen
 <h1>Wat ik heb geleerd</h1>
 -hoe clamps werken en hoe je ze kan gebruiken
--geleerd over aria-labels dat je die kan gerbuiken voor het voorlezen met een screen reader iets anders te laten lezen
+-geleerd over aria-labels dat je die kan gebruiken voor het voorlezen met een screen reader iets anders te laten lezen
 -geleerd over aria current om aan te geven in css dat je op een bepaalde pagina bent 
 </details>
 <details>
@@ -127,7 +140,7 @@ ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch
 -niet echt alleen de naam van waar je naar toe gaat niet echt dat het een knop is
 
 met toetsenbord
--je kan meeste van de knoppen bereikene met de tab toetsen
+-je kan meeste van de knoppen bereiken met de tab toetsen
 -de volgorde kan nog wat werk hebben omdat het niet logisch is dat je begint met de kleurenthema
 -er zijn focusstats maar ze zijn heel basic
 
@@ -165,12 +178,12 @@ Wat zijn HTML landmark role elements?
 dingen zoals main footer of header
 
 Wat zijn heading elementen en hoe horen deze 'genest' te worden?
-dingen zoals h1 of een img en op een logische manier zodat je ze makkelijk kan kopieren of tergu halen om aan te passen zodat je ze makkelijk kan vinden
+dingen zoals h1 of een img en op een logische manier zodat je ze makkelijk kan kopieren of terug halen om aan te passen zodat je ze makkelijk kan vinden
 
 Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
-ik probeer ze te vermeiden tenzij het te veel moeite is.en mijn vermoedens niet vercompleet.
+ik probeer ze te vermijden tenzij het te veel moeite is.en mijn vermoedens niet compleet.
 
-ik heb ook geleerd over hoe je elementen kan laten pulseren en dit heb ik toegepast op mijn filmrollen om de gerbuiker te laten klikken
+ik heb ook geleerd over hoe je elementen kan laten pulseren en dit heb ik toegepast op mijn filmrollen om de gebruiker te laten klikken
 
 </details>
 
@@ -191,7 +204,7 @@ code aanpassen in vscode omdat die gelinked is aan mijn domein naam
    het is een persoonlijke website dat niet op andere bedrijven afhangt om
 
 2.Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.
-6 verschilelnde factoren hoe fluide het is hoe interactief het is hoe toegangelijk het is hoe veel dat a het op neemt en hoe expresief het is en heo leuk verassend het is
+6 verschillende factoren hoe fluide het is hoe interactief het is hoe toegankelijk het is hoe veel dat a het op neemt en hoe expresief het is en heo leuk verrassend het is
 
 3.Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
 https://ky.fyi/
@@ -201,7 +214,7 @@ https://timobecker.com/
 <details>
 <summary>18-11</summary>
 <img src="readme-images/WhatsApp Image 2026-11-18 at 12.05.42.jpeg" alt ="foto crazy8" witdh="600">
-ik heb hier 8 verschillende ideeën verzonnen voor de digtal garden. de eerste paar zijn een beetj basic door te spelen met de locatie van de elementen. daarna was ik wat origneler met de ideeen. Nummer 5 is bijvoorbeeld een film rol wat je uit rolt om mijn mening te zien en nummer 7 is dat je informatie ziet op een bioscoopscherm.
+ik heb hier 8 verschillende ideeën verzonnen voor de digtal garden. de eerste paar zijn een beetje basic door te spelen met de locatie van de elementen. daarna was ik wat origneler met de ideeen. Nummer 5 is bijvoorbeeld een film rol wat je uit rolt om mijn mening te zien en nummer 7 is dat je informatie ziet op een bioscoopscherm.
 
 Mijn tafelgenoten vonden nummer 5 en 7 ook het mooist en orgineelst dus ik ga kijken of ik daar iets mee kan doen voor css.
 
@@ -232,22 +245,22 @@ ik heb geleerd over transparent en de andere gradients en hoe je die moet gebrui
 <summary>23-11</summary>
 
 Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
-lange zinnen die niet responsif zijn
+lange zinnen die niet responsive zijn
 
 Vertel welke volgende stap je neemt om je website responsive te maken.
-ik ga proberen om het klikbaar te maken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groote scherm werkt
+ik ga proberen om het klikbaar te maken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groot scherm werkt
 
 Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
 geen idee hier moet ik nog naar kijken
 
-ik heb in illustrator een film rol gemaakt en geleerd over mask en het substiederen er van om gaten er in te maken om het doorzichtig te maken.
+ik heb in illustrator een film rol gemaakt en geleerd over mask en het substitueren er van om gaten er in te maken om het doorzichtig te maken.
 
-ik heb ook met linear gradients een film rol gemaakt waar ik dan de teakst en de plaatje op kan etten als je op de metalen film rol hebt geklikt
+ik heb ook met linear gradients een film rol gemaakt waar ik dan de tekst en de plaatje op kan zetten als je op de metalen film rol hebt geklikt
 
 </details>
 <details>
 <summary>24-11</summary>
-ik heb vandaag gewerkt aan het uit rollen en de animatie van de metalen filmrol en dat de daat werkelijke filmrol er ook nog uitkomt acherna. Ik had aleen een beetje moeite met de groote van de metalen filmrol want wat er achterna moet komen moet wel groot genoeg zijn dat ik er nog wel op kan typen en een plaatje kan zetten maar niet te groot dat het het hele scherm op neemt. of misschien wel dit heb ik nog niet getest of dit te veel is, want ik heb nog steeds dat ik een beetje ruimte te kort heb ik kan ook doen
+ik heb vandaag gewerkt aan het uit rollen en de animatie van de metalen filmrol en dat de dat werkelijke filmrol er ook nog uitkomt achterna. Ik had alleen een beetje moeite met de grootte van de metalen filmrol want wat er achterna moet komen moet wel groot genoeg zijn dat ik er nog wel op kan typen en een plaatje kan zetten maar niet te groot dat het het hele scherm op neemt. of misschien wel dit heb ik nog niet getest of dit te veel is, want ik heb nog steeds dat ik een beetje ruimte te kort heb ik kan ook doen
 <img src="readme-images\Schermafbeelding 2026-11-23 151251.png" alt ="flag" witdh="600"> 
 <img src="readme-images\Schermafbeelding 2026-11-23 151258.png" alt ="flag" witdh="600"> 
 <img src="readme-images\Schermafbeelding 2026-11-24 162537.png" alt ="flag" witdh="600"> 
@@ -272,7 +285,7 @@ witruimte
 
 <details>
 <summary>26-11</summary>
-ik vandaag niet heel veel tijd dus ik de code op geschoon door de tijdelijke divjes weg te halen en geprobeerd om de do and dont te gerbruiken en en ik heb  nog een film rol toe te voegen 
+ik vandaag niet heel veel tijd dus ik de code op geschoon door de tijdelijke divjes weg te halen en geprobeerd om de do and dont te gebruiken en en ik heb  nog een film rol toe te voegen 
 </details>
 <details>
 <summary>27-11</summary>
