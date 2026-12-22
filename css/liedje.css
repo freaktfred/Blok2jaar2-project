@@ -3,14 +3,37 @@
   font-family: "Seraphs";
   src: url("../fonts/SeraphsVF.woff2") format("woff2");
 }
+html {
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      scale: 1;
+    }
+
+    img {
+      animation: none;
+    }
+
+    &::after {
+      animation: none;
+      transition: none;
+    }
+  }
+}
 /* MARK: items */
 body {
   font-family: "Seraphs";
-  margin-top: 3rem;
+
   /* background-color: lightblue; */
 }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem;
+}
 .button-liedjepagina {
-  display: inline-block;
   padding: 0.5rem 1rem;
   background-color: #007bff;
   color: white;
@@ -21,8 +44,7 @@ body {
 }
 h1 {
   font-size: 2.5rem;
-  text-align: right;
-  margin-top: -1em;
+  text-align: left;
 }
 p {
   font-size: 1.5rem;
@@ -48,13 +70,31 @@ p {
   position: absolute;
   font-size: 4rem;
   right: 6.5em;
-  top: 4.5em;
+  top: 4.4em;
+  animation: groterkleiner 3s linear infinite;
+}
+@keyframes groterkleiner {
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
 }
 body > svg {
   inline-size: 15em;
   block-size: 15em;
   display: block;
   margin-inline: auto;
+  animation: draaien 10s linear infinite;
+}
+@keyframes draaien {
+  50% {
+    transform: rotate(-180deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
 }
 .regel-6 {
   background-color: black;
@@ -62,6 +102,9 @@ body > svg {
   margin-inline: auto;
   padding: 0 1rem 0 1rem;
   color: white;
+  &:hover {
+    color: black;
+  }
 }
 .regel-7 {
   letter-spacing: 1rem;

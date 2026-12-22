@@ -4,12 +4,28 @@
 <h1>Wat ik heb gedaan</h1>
 <h1>Wat ik heb geleerd</h1>
 </details>
+<details>
+<summary>18-12</summary>
+
+<h1>Wat ik heb gedaan</h1>
+Feedback gesprek met Diederick:
+-goed kijken naar de ruimte tussen dingen 
+-mobile kunnen de elementen wat straker
+-iets van een metalen glans geven aan de filmrol
+- misschien een gouden zilveren en bronze in de navigatie
+-mis een beetje het doel van de pagina/ dat is niet zichtbaar
+
+<h1>Wat ik heb geleerd</h1>
+</details>
 
 <details>
 <summary>16-12</summary>
 
 <h1>Wat ik heb gedaan</h1>
-feedback Diederick: je hebt nu geëxperimenteerd nu moet er nog samenhang komen tussen de woorden.
+feedback Diederick: 
+-je hebt nu geëxperimenteerd nu moet er nog samenhang komen tussen de woorden.
+-ook maak het duidelijker dat het een titel is: dit heb ik gedaan door de titel te verplaatsen naar rechts boven
+
 -Ik heb ook de div verwijderd voor de knop omdat dit niet nodig was en dit gewoon kon doen zonder het en met een border
 feedback Lianne: ik zou de tekst waar ze de woorden langer uitspreken ook langer uitspreiden met letterspacing.
 
@@ -22,10 +38,10 @@ feedback Lianne: ik zou de tekst waar ze de woorden langer uitspreken ook langer
 2 Noem drie manieren om chaos in je ontwerp te voorkomen.
 hiërarchie
 contrast
-cohenrentie
+coherentie
 
 3 Hoeveel gekkigheid moet er in je werk zitten?
-genoeg om de gebruiker te intreseren
+genoeg om de gebruiker te interesseren
 
 </details>
 <details>

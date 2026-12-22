@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Laag_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 500">
+  <!-- Generator: Adobe Illustrator 29.8.11, SVG Export Plug-In . SVG Version: 2.1.1 Build 11)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Naamloos_verloop_7);
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6 {
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .st0, .st1, .st3, .st4, .st5, .st6 {
+        stroke: #2b2f33;
+      }
+
+      .st7 {
+        fill: url(#Naamloos_verloop_15);
+      }
+
+      .st1 {
+        fill: url(#Naamloos_verloop_5);
+      }
+
+      .st8 {
+        fill: url(#Naamloos_verloop_14);
+      }
+
+      .st9 {
+        fill: url(#Naamloos_verloop_11);
+      }
+
+      .st10 {
+        fill: url(#Naamloos_verloop_12);
+      }
+
+      .st2 {
+        fill: url(#Naamloos_verloop);
+        stroke: url(#Naamloos_verloop_2);
+      }
+
+      .st3 {
+        fill: url(#Naamloos_verloop_8);
+      }
+
+      .st4 {
+        fill: url(#Naamloos_verloop_10);
+      }
+
+      .st11 {
+        fill: url(#Naamloos_verloop_20);
+      }
+
+      .st5 {
+        fill: url(#Naamloos_verloop_6);
+      }
+
+      .st12 {
+        fill: url(#Naamloos_verloop_16);
+      }
+
+      .st13 {
+        fill: url(#Naamloos_verloop_3);
+      }
+
+      .st14 {
+        fill: url(#Naamloos_verloop_13);
+      }
+
+      .st6 {
+        fill: url(#Naamloos_verloop_9);
+      }
+    </style>
+    <linearGradient id="Naamloos_verloop" data-name="Naamloos verloop" x1="-344.01" y1="670.45" x2="-343.21" y2="669.45" gradientTransform="translate(134053.31 261128.85) scale(389.4 -389.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7d838a"/>
+      <stop offset=".14" stop-color="#f4f6f8"/>
+      <stop offset=".3" stop-color="#a3a9af"/>
+      <stop offset=".48" stop-color="#eceef0"/>
+      <stop offset=".64" stop-color="#8b9197"/>
+      <stop offset=".82" stop-color="#dfe2e5"/>
+      <stop offset="1" stop-color="#6a7076"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_2" data-name="Naamloos verloop 2" x1="-344.11" y1="670.45" x2="-343.11" y2="669.45" gradientTransform="translate(134053.31 261128.85) scale(389.4 -389.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".5" stop-color="#6a7076"/>
+      <stop offset="1" stop-color="#1c1f22"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_3" data-name="Naamloos verloop 3" x1="-343.11" y1="670.45" x2="-344.11" y2="669.45" gradientTransform="translate(134053.31 261128.85) scale(389.4 -389.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#000" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="Naamloos_verloop_20" data-name="Naamloos verloop 20" cx="632" cy="195.89" fx="632" fy="195.89" r="1.41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f8f8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_5" data-name="Naamloos verloop 5" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5121.75 10428.27) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_6" data-name="Naamloos verloop 6" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5094.92 10428.59) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_7" data-name="Naamloos verloop 7" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5081.44 10406.07) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_8" data-name="Naamloos verloop 8" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5135.27 10405.9) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_9" data-name="Naamloos verloop 9" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5121.45 10383.04) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <radialGradient id="Naamloos_verloop_10" data-name="Naamloos verloop 10" cx="-321.8" cy="659.49" fx="-321.8" fy="659.49" r=".9" gradientTransform="translate(5095.01 10383.04) scale(15.1 -15.4)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9ebed"/>
+      <stop offset=".55" stop-color="#8a9096"/>
+      <stop offset="1" stop-color="#3d4247"/>
+    </radialGradient>
+    <linearGradient id="Naamloos_verloop_11" data-name="Naamloos verloop 11" x1="-339.7" y1="668.84" x2="-338.7" y2="667.84" gradientTransform="translate(22615.45 55119.63) scale(65.61 -82.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_12" data-name="Naamloos verloop 12" x1="-339.78" y1="668.77" x2="-338.78" y2="667.77" gradientTransform="translate(22399.64 55125.71) scale(65.61 -82.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_13" data-name="Naamloos verloop 13" x1="-340.73" y1="668.71" x2="-339.73" y2="667.71" gradientTransform="translate(27951.14 51842.25) scale(81.57 -77.06)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_14" data-name="Naamloos verloop 14" x1="-340.7" y1="668.75" x2="-339.7" y2="667.75" gradientTransform="translate(27592.91 53642.57) scale(80.19 -79.75)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_15" data-name="Naamloos verloop 15" x1="-340.7" y1="668.74" x2="-339.7" y2="667.74" gradientTransform="translate(27492.51 53403.32) scale(80.24 -79.69)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_16" data-name="Naamloos verloop 16" x1="-340.8" y1="668.64" x2="-339.8" y2="667.64" gradientTransform="translate(27979.72 52123.8) scale(81.33 -77.77)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset=".35" stop-color="#6f757b"/>
+      <stop offset=".65" stop-color="#a9aeb3"/>
+      <stop offset="1" stop-color="#4f5459"/>
+    </linearGradient>
+  </defs>
+  <path class="st2" d="M250,55.38c-107.53,0-194.7,87.17-194.7,194.7s87.17,194.7,194.7,194.7,194.7-87.17,194.7-194.7S357.53,55.38,250,55.38ZM192.08,108.81c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM232.04,253.07c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM91.55,255.29c0-23.48,19.04-42.52,42.52-42.52s42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52ZM194.18,397.16c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM237.97,283.29c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM238.06,237.74c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM307.02,110.11c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM285.87,252.9c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM264.5,222.34c4.17,0,7.55,3.45,7.55,7.7s-3.38,7.7-7.55,7.7-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7ZM264.8,282.97c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM313.49,395.8c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM366.96,292.64c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52Z"/>
+  <path class="st13" d="M250,55.38c-107.53,0-194.7,87.17-194.7,194.7s87.17,194.7,194.7,194.7,194.7-87.17,194.7-194.7S357.53,55.38,250,55.38ZM192.08,108.81c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM232.04,253.07c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM91.55,255.29c0-23.48,19.04-42.52,42.52-42.52s42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52ZM194.18,397.16c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM237.97,283.29c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM238.06,237.74c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM307.02,110.11c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM285.87,252.9c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM264.5,222.34c4.17,0,7.55,3.45,7.55,7.7s-3.38,7.7-7.55,7.7-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7ZM264.8,282.97c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM313.49,395.8c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM366.96,292.64c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52Z"/>
+  <path class="st11" d="M250,55.38c-107.53,0-194.7,87.17-194.7,194.7s87.17,194.7,194.7,194.7,194.7-87.17,194.7-194.7S357.53,55.38,250,55.38ZM192.08,108.81c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM232.04,253.07c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM91.55,255.29c0-23.48,19.04-42.52,42.52-42.52s42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52ZM194.18,397.16c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM237.97,283.29c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM238.06,237.74c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM307.02,110.11c23.48,0,42.52,19.04,42.52,42.52s-19.04,42.52-42.52,42.52-42.52-19.04-42.52-42.52,19.04-42.52,42.52-42.52ZM285.87,252.9c0,4.25-3.38,7.7-7.55,7.7s-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7h0ZM264.5,222.34c4.17,0,7.55,3.45,7.55,7.7s-3.38,7.7-7.55,7.7-7.55-3.45-7.55-7.7,3.38-7.7,7.55-7.7ZM264.8,282.97c-4.17,0-7.55-3.45-7.55-7.7s3.38-7.7,7.55-7.7,7.55,3.45,7.55,7.7-3.38,7.7-7.55,7.7ZM313.49,395.8c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52ZM366.96,292.64c-23.48,0-42.52-19.04-42.52-42.52s19.04-42.52,42.52-42.52,42.52,19.04,42.52,42.52-19.04,42.52-42.52,42.52Z"/>
+  <g>
+    <ellipse class="st1" cx="264.8" cy="275.27" rx="7.55" ry="7.7"/>
+    <ellipse class="st5" cx="237.97" cy="275.59" rx="7.55" ry="7.7"/>
+    <ellipse class="st0" cx="224.49" cy="253.07" rx="7.55" ry="7.7"/>
+    <ellipse class="st3" cx="278.32" cy="252.9" rx="7.55" ry="7.7"/>
+    <ellipse class="st6" cx="264.5" cy="230.04" rx="7.55" ry="7.7"/>
+    <ellipse class="st4" cx="238.06" cy="230.04" rx="7.55" ry="7.7"/>
+  </g>
+  <g>
+    <path class="st9" d="M385.3,214.17c-14.19-12.06-57.01-3.18-59.16,32.03-2.99,48.97,50.89,49.69,58.75,40.28,8.53-10.21,9.28-64.77.41-72.31h0Z"/>
+    <path class="st10" d="M175.23,259.17c3-48.97-50.87-49.7-58.74-40.29-8.53,10.21-9.3,64.77-.43,72.31,14.19,12.06,57.01,3.2,59.17-32.02h0Z"/>
+    <path class="st14" d="M154.18,349.99c3.89,12.72,49.18,43.17,60.34,39.86,17.85-5.3,33.82-46.01,5.5-67.05-39.39-29.26-69.42,15.46-65.84,27.19Z"/>
+    <path class="st8" d="M287.21,321.19c-36.69,32.57.95,71.12,13.16,70,13.25-1.21,52.31-39.31,51.35-50.92-1.54-18.56-38.13-42.51-64.51-19.09h0Z"/>
+    <path class="st7" d="M217.95,183.72c36.84-32.4-.62-71.12-12.84-70.06-13.25,1.15-52.49,39.07-51.58,50.68,1.45,18.56,37.93,42.69,64.42,19.38Z"/>
+    <path class="st12" d="M280.56,183.53c38.22,30.77,69.97-12.75,66.85-24.61-3.39-12.86-47.46-45.05-58.74-42.18-18.04,4.6-35.59,44.66-8.11,66.79h0Z"/>
+  </g>
+</svg>
