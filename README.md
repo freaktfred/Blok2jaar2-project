@@ -5,15 +5,29 @@
 <h1>Wat ik heb geleerd</h1>
 </details>
 <details>
+<summary>22-12</summary>
+
+<h1>Wat ik heb gedaan</h1>
+ik heb een metalen gloed geprobeerd toe te voegen aan de filmrol om het niet heel cartoony er uit te laten zien na de feedback van diederik
+<img src="readme-images\22-11metalengloed\Schermafbeelding 2026-12-20 160428.png" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\22-11metalengloed\Schermafbeelding 2026-12-20 160451.png" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.22.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.24.jpeg" alt ="foto tekenopdracht" width="400">
+<h1>Wat ik heb geleerd</h1>
+- hoe je een metalen glow kan maken met illustrator dit doe je namelijk door een gradient toe te voegen die wisselt tussen lichte en donker grijs en dat geeft het gevoel dat het van metaal is 
+</details>
+
+<details>
 <summary>18-12 feedback ontvangen Diederick</summary>
 
 <h1>Wat ik heb gedaan</h1>
 Feedback gesprek met Diederick:
 -goed kijken naar de ruimte tussen dingen 
--mobile kunnen de elementen wat straker
+-mobile kunnen de elementen wat strakker
 -iets van een metalen glans geven aan de filmrol
 - misschien een gouden zilveren en bronze in de navigatie
 -mis een beetje het doel van de pagina/ dat is niet zichtbaar
+-kerstkaart gemaakt
 
 <h1>Wat ik heb geleerd</h1>
 </details>
@@ -48,15 +62,15 @@ genoeg om de gebruiker te interesseren
 <summary>15-12 liedje pagina gemaakt</summary>
 
 <h1>Wat ik heb gedaan</h1>
-<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164308.png" alt ="screenshotwerk" witdh="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164308.png" alt ="screenshotwerk" width="400">
 
-<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171143.png" alt ="screenshotwerk" witdh="400">
-<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171152.png" alt ="screenshotwerk" witdh="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171143.png" alt ="screenshotwerk" width="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 171152.png" alt ="screenshotwerk" width="400">
 Ik heb met schetsen die ik gister heb gemaakt een eerste versie gemaakt van het liedje pagina hier heb ik bijna alle code die we gister geleerd hadden gebruikt en weer de cirkel die ik eerder had gebruikt voor mijn film rol om de tekst in een rondje te zetten.
-<img src="readme-images\15-12\Schermafbeelding 2026-12-15 165346.png" alt ="screenshotwerk" witdh="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 165346.png" alt ="screenshotwerk" width="400">
 ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug kan
 <h1>Wat ik heb geleerd</h1>
-<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164710.png" alt ="screenshotwerk" witdh="400">
+<img src="readme-images\15-12\Schermafbeelding 2026-12-15 164710.png" alt ="screenshotwerk" width="400">
 -ik heb geleerd over margin-inline en dat het bijna altijd beter is om te gebruiken 
 -ik heb ook geleerd dat je cirkel kleiner kan maken daar mee en niet de getallen hoef aan te passen
 -en hoe je line-height kan gebruiken
@@ -65,10 +79,10 @@ ik heb ook 2 knoppen toegevoegd zodat je naar de pagina kan gaan en weer terug k
 <summary>14-12 intro liedjepagina</summary>
 
 <h1>Wat ik heb gedaan</h1>
-<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.20.jpeg" alt ="foto tekenopdracht" witdh="400">
-<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.21.jpeg" alt ="foto tekenopdracht" witdh="400">
-<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.22.jpeg" alt ="foto tekenopdracht" witdh="400">
-<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.24.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.20.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.21.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.22.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\14-12\WhatsApp Image 2026-12-14 at 14.18.24.jpeg" alt ="foto tekenopdracht" width="400">
 Feedback lianne: zij vond tekening 2 mooi door de springende letters en hiërarchie en het cirkeltje interesant
 nummer 8 de essentie van het nummer en de gedraaide letters hebben persoonlijkheid elke letter op zich zelf
 <h1>Wat ik heb geleerd</h1>
@@ -105,10 +119,10 @@ plaatsing daar kun je de meeste hiërarchie mee aanbrengen
 <summary>11-12 zelf evalutatie</summary>
 
 <h1>Wat ik heb gedaan</h1>
-<img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" witdh="400">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.58.jpeg" alt ="foto tekenopdracht" witdh="400">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.59.jpeg" alt ="foto tekenopdracht" witdh="400">
-<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.33.07.jpeg" alt ="foto tekenopdracht" witdh="400">
+<img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" width="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.58.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.28.59.jpeg" alt ="foto tekenopdracht" width="400">
+<img src="readme-images\11-12\WhatsApp Image 2026-12-11 at 10.33.07.jpeg" alt ="foto tekenopdracht" width="400">
 <h1>Wat ik heb geleerd</h1>
 </details>
 <details>
@@ -135,8 +149,8 @@ dat is namelijk als de parent van een flex heeft maar je alsnog de positie van e
 <h1>Wat ik heb gedaan</h1>
 ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch. Dit heb ik gedaan met door een switch te maken in illustrator eentje die aan staat en eentje die uit staat. wat dus simboleerd dat het licht aan en uit gaat.
 
-<img src="images\lichtknop\lichtknop versie 1 aan.svg" alt ="foto crazy8" witdh="600">
-<img src="images\lichtknop\lichtknop versie 1 uit.svg" alt ="foto crazy8" witdh="600">
+<img src="images\lichtknop\lichtknop versie 1 aan.svg" alt ="foto crazy8" width="600">
+<img src="images\lichtknop\lichtknop versie 1 uit.svg" alt ="foto crazy8" width="600">
 <h1>Wat heb ik geleerd</h1>
 -Hoe je foto met dark en light mode kan hebben 
 -het toepassen van de grid in mijn eigen project
@@ -145,12 +159,12 @@ ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch
 </details>
 <details>
 <summary>7-12 website beoordeeld op toegankelijkheid</summary>
-<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.43.jpeg" alt ="foto bi weekly -02" witdh="600">
-<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.44.jpeg" alt ="foto bi weekly -02" witdh="600">
+<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.43.jpeg" alt ="foto bi weekly -02" width="600">
+<img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.44.jpeg" alt ="foto bi weekly -02" width="600">
 
 -nee ik kan de lijst niet openen
 -nog niet want ik kan niet bij de kopjes komen
-<img src="readme-images\7-12\Schermafbeelding 2026-12-07 132318.png" alt ="foto crazy8" witdh="600">
+<img src="readme-images\7-12\Schermafbeelding 2026-12-07 132318.png" alt ="foto crazy8" width="600">
 -nee dat is nog niet geberut
 -nee ze zeggen nu gewoon het kpje
 -niet echt alleen de naam van waar je naar toe gaat niet echt dat het een knop is
@@ -165,15 +179,15 @@ met toetsenbord
 
 <details>
 <summary>4-12 dark theme</summary>
-<img src="readme-images\4-12\Schermafbeelding 2026-12-04 094327.png" alt ="foto crazy8" witdh="600">
+<img src="readme-images\4-12\Schermafbeelding 2026-12-04 094327.png" alt ="foto crazy8" width="600">
 ik heb de dark theme geprobeerd maar het viel weg op de achtergrond.
 </details>
 <details>
 <summary>2-12 screen reader</summary>
-<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" witdh="600">
-<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" witdh="600">
+<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" width="600">
+<img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" width="600">
 we hebben dark patterns verbeterd van amazon om deze niet meer te hebben
-<img src="readme-images\WhatsApp Image 2026-12-02 at 11.07.54.jpeg" alt ="foto lijstje shortcuts" witdh="600">
+<img src="readme-images\WhatsApp Image 2026-12-02 at 11.07.54.jpeg" alt ="foto lijstje shortcuts" width="600">
 lijstje met shortcuts keybord
 
 Wat is een wireflow en wat heb je er aan?
@@ -236,10 +250,10 @@ witruimte
 <details>
 <summary>24-11 animatie filmrol</summary>
 ik heb vandaag gewerkt aan het uit rollen en de animatie van de metalen filmrol en dat de dat werkelijke filmrol er ook nog uitkomt achterna. Ik had alleen een beetje moeite met de grootte van de metalen filmrol want wat er achterna moet komen moet wel groot genoeg zijn dat ik er nog wel op kan typen en een plaatje kan zetten maar niet te groot dat het het hele scherm op neemt. of misschien wel dit heb ik nog niet getest of dit te veel is, want ik heb nog steeds dat ik een beetje ruimte te kort heb ik kan ook doen
-<img src="readme-images\Schermafbeelding 2026-11-23 151251.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-23 151258.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-24 162537.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-24 164441.png" alt ="flag" witdh="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-23 151251.png" alt ="flag" width="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-23 151258.png" alt ="flag" width="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-24 162537.png" alt ="flag" width="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-24 164441.png" alt ="flag" width="600"> 
 </details>
 
 <details>
@@ -262,27 +276,27 @@ ik heb ook met linear gradients een film rol gemaakt waar ik dan de tekst en de 
 
 <details>
 <summary>20-11</summary>
-<img src="readme-images\Schermafbeelding 2026-11-27 091110.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091128.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091137.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091146.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091152.png" alt ="flag" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091110.png" alt ="flag" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091128.png" alt ="flag" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091137.png" alt ="flag" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091146.png" alt ="flag" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091152.png" alt ="flag" width="600">
 ik heb geleerd over transparent en de andere gradients en hoe je die moet gebruiken het is nog niet gelukt om te leren over before en after te leren. maar wel om een een moeilijke vlag te maken namelijk de flag van monaco.
 </details>
 
 <details>
 <summary>19-11 eerste versie kleurenpalet uitkiezen</summary>
-<img src="readme-images\Schermafbeelding 2026-11-19 162437.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 162622.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 162819.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163212.png" alt ="screenshot kleurenpalet" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163109.png" alt ="screenshot kleurenpalet" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163015.png" alt ="screenshot kleurenpalet" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 162437.png" alt ="screenshot lettertype" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 162622.png" alt ="screenshot lettertype" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 162819.png" alt ="screenshot lettertype" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163212.png" alt ="screenshot kleurenpalet" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163109.png" alt ="screenshot kleurenpalet" width="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163015.png" alt ="screenshot kleurenpalet" width="600">
 </details>
 
 <details>
 <summary>18-11 ideeën verzinnen digtal garden</summary>
-<img src="readme-images/WhatsApp Image 2026-11-18 at 12.05.42.jpeg" alt ="foto crazy8" witdh="600">
+<img src="readme-images/WhatsApp Image 2026-11-18 at 12.05.42.jpeg" alt ="foto crazy8" width="600">
 ik heb hier 8 verschillende ideeën verzonnen voor de digtal garden. de eerste paar zijn een beetje basic door te spelen met de locatie van de elementen. daarna was ik wat origneler met de ideeen. Nummer 5 is bijvoorbeeld een film rol wat je uit rolt om mijn mening te zien en nummer 7 is dat je informatie ziet op een bioscoopscherm.
 
 Mijn tafelgenoten vonden nummer 5 en 7 ook het mooist en orgineelst dus ik ga kijken of ik daar iets mee kan doen voor css.
