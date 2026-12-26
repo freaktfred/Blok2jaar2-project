@@ -5,7 +5,7 @@
 <h1>Wat ik heb geleerd</h1>
 </details>
 <details>
-<summary>18-12</summary>
+<summary>18-12 feedback ontvangen Diederick</summary>
 
 <h1>Wat ik heb gedaan</h1>
 Feedback gesprek met Diederick:
@@ -19,7 +19,7 @@ Feedback gesprek met Diederick:
 </details>
 
 <details>
-<summary>16-12</summary>
+<summary>16-12 woorden songtekst besproken met diedrick en eerste poging gedaan om het te fixen</summary>
 
 <h1>Wat ik heb gedaan</h1>
 feedback Diederick: 
@@ -102,7 +102,7 @@ plaatsing daar kun je de meeste hiërarchie mee aanbrengen
 
 </details>
 <details>
-<summary>11-12</summary>
+<summary>11-12 zelf evalutatie</summary>
 
 <h1>Wat ik heb gedaan</h1>
 <img src="readme-images\11-12\zelfevaluatie.jpeg" alt ="foto zelfevaluatie" witdh="400">
@@ -112,7 +112,7 @@ plaatsing daar kun je de meeste hiërarchie mee aanbrengen
 <h1>Wat ik heb geleerd</h1>
 </details>
 <details>
-<summary>10-12</summary>
+<summary>10-12 </summary>
 
 <h1>Wat ik heb gedaan</h1>
 heb 
@@ -121,7 +121,7 @@ heb
 dat is namelijk als de parent van een flex heeft maar je alsnog de positie van een kind wil aanpassen
 </details>
 <details>
-<summary>9-12</summary>
+<summary>9-12 website scalebaar</summary>
 <h1>Wat ik heb gedaan</h1>
 -ik heb vandaag toegevoegd dat je als je animatie uit hebt dat ej die niet ziet
 -ik heb ook de nav scalebaar gemaakt voor grote en kleinere schermen
@@ -131,7 +131,7 @@ dat is namelijk als de parent van een flex heeft maar je alsnog de positie van e
 -geleerd over aria current om aan te geven in css dat je op een bepaalde pagina bent 
 </details>
 <details>
-<summary>8-12</summary>
+<summary>8-12 knop light dark verbeteren</summary>
 <h1>Wat ik heb gedaan</h1>
 ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch. Dit heb ik gedaan met door een switch te maken in illustrator eentje die aan staat en eentje die uit staat. wat dus simboleerd dat het licht aan en uit gaat.
 
@@ -144,7 +144,7 @@ ik ben vandaag bezig geweest met het verbeteren van de light en dark mode switch
 
 </details>
 <details>
-<summary>7-12</summary>
+<summary>7-12 website beoordeeld op toegankelijkheid</summary>
 <img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.43.jpeg" alt ="foto bi weekly -02" witdh="600">
 <img src="readme-images\7-12\WhatsApp Image 2026-12-10 at 17.56.44.jpeg" alt ="foto bi weekly -02" witdh="600">
 
@@ -162,13 +162,14 @@ met toetsenbord
 
 - nee er is geen skip to content link
 </details>
+
 <details>
-<summary>4-12</summary>
+<summary>4-12 dark theme</summary>
 <img src="readme-images\4-12\Schermafbeelding 2026-12-04 094327.png" alt ="foto crazy8" witdh="600">
 ik heb de dark theme geprobeerd maar het viel weg op de achtergrond.
 </details>
 <details>
-<summary>2-12</summary>
+<summary>2-12 screen reader</summary>
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.07.jpeg" alt ="foto crazy8" witdh="600">
 <img src="readme-images\WhatsApp Image 2026-12-02 at 09.46.08.jpeg" alt ="foto crazy8" witdh="600">
 we hebben dark patterns verbeterd van amazon om deze niet meer te hebben
@@ -188,7 +189,7 @@ dat je makkelijk door de pagina kan komen met een screen reader
 </details>
 
 <details>
-<summary>29-11</summary>
+<summary>29-11 elementen animeren</summary>
 
 Wat zijn HTML landmark role elements?
 dingen zoals main footer of header
@@ -204,87 +205,20 @@ ik heb ook geleerd over hoe je elementen kan laten pulseren en dit heb ik toegep
 </details>
 
 <details>
-<summary>9-11</summary>
-
-1. Leg uit wat een source hosting platform is en voor welke jij gekozen hebt.
-   een platform waar je website domeinen kan kopen om te hosten om een website te krijgen
-2. Vertel welke domeinnaam jij gekozen hebt en hoe je die hebt gekoppeld aan jouw pagina.
-   mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.nl ik vond het grappig dat je het juiste aantal m's moet typen om de website te kunnen openen veel stappen in dlo te volgen
-3. Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden.
-code aanpassen in vscode omdat die gelinked is aan mijn domein naam
-</details>
-<details>
-<summary>16-11</summary>
-
-4. Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.
-   het is een persoonlijke website dat niet op andere bedrijven afhangt om
-
-2.Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.
-6 verschillende factoren hoe fluide het is hoe interactief het is hoe toegankelijk het is hoe veel dat a het op neemt en hoe expresief het is en heo leuk verrassend het is
-
-3.Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
-https://ky.fyi/
-https://timobecker.com/
-
-</details>
-<details>
-<summary>18-11</summary>
-<img src="readme-images/WhatsApp Image 2026-11-18 at 12.05.42.jpeg" alt ="foto crazy8" witdh="600">
-ik heb hier 8 verschillende ideeën verzonnen voor de digtal garden. de eerste paar zijn een beetje basic door te spelen met de locatie van de elementen. daarna was ik wat origneler met de ideeen. Nummer 5 is bijvoorbeeld een film rol wat je uit rolt om mijn mening te zien en nummer 7 is dat je informatie ziet op een bioscoopscherm.
-
-Mijn tafelgenoten vonden nummer 5 en 7 ook het mooist en orgineelst dus ik ga kijken of ik daar iets mee kan doen voor css.
-
-ik heb ook visual research gedaan zie miro
-
-</details>
-<details>
-<summary>19-11</summary>
-<img src="readme-images\Schermafbeelding 2026-11-19 162437.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 162622.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 162819.png" alt ="screenshot lettertype" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163212.png" alt ="screenshot kleurenpalet" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163109.png" alt ="screenshot kleurenpalet" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-19 163015.png" alt ="screenshot kleurenpalet" witdh="600">
-
-</details>
-<details>
-<summary>20-11</summary>
-<img src="readme-images\Schermafbeelding 2026-11-27 091110.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091128.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091137.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091146.png" alt ="flag" witdh="600">
-<img src="readme-images\Schermafbeelding 2026-11-27 091152.png" alt ="flag" witdh="600">
-ik heb geleerd over transparent en de andere gradients en hoe je die moet gebruiken het is nog niet gelukt om te leren over before en after te leren. maar wel om een een moeilijke vlag te maken namelijk de flag van monaco.
-
-</details>
-<details>
-<summary>23-11</summary>
-
-Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
-lange zinnen die niet responsive zijn
-
-Vertel welke volgende stap je neemt om je website responsive te maken.
-ik ga proberen om het klikbaar te maken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groot scherm werkt
-
-Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
-geen idee hier moet ik nog naar kijken
-
-ik heb in illustrator een film rol gemaakt en geleerd over mask en het substitueren er van om gaten er in te maken om het doorzichtig te maken.
-
-ik heb ook met linear gradients een film rol gemaakt waar ik dan de tekst en de plaatje op kan zetten als je op de metalen film rol hebt geklikt
-
-</details>
-<details>
-<summary>24-11</summary>
-ik heb vandaag gewerkt aan het uit rollen en de animatie van de metalen filmrol en dat de dat werkelijke filmrol er ook nog uitkomt achterna. Ik had alleen een beetje moeite met de grootte van de metalen filmrol want wat er achterna moet komen moet wel groot genoeg zijn dat ik er nog wel op kan typen en een plaatje kan zetten maar niet te groot dat het het hele scherm op neemt. of misschien wel dit heb ik nog niet getest of dit te veel is, want ik heb nog steeds dat ik een beetje ruimte te kort heb ik kan ook doen
-<img src="readme-images\Schermafbeelding 2026-11-23 151251.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-23 151258.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-24 162537.png" alt ="flag" witdh="600"> 
-<img src="readme-images\Schermafbeelding 2026-11-24 164441.png" alt ="flag" witdh="600"> 
+<summary>27-11 feedback ontvangen</summary>
+feedback van gesprek met leraar:
+meer vragen aan de leraren of het goed is dus nu wat meer dingen verwijderen 
+meer css code in elkaar zetten zodat je beter kan zien waar het bij hoort 
+read me aanpassen
 </details>
 
 <details>
-<summary>25-11</summary>
+<summary>26-11 code verbeterd</summary>
+ik vandaag niet heel veel tijd dus ik de code op verbeterd door de tijdelijke divjes weg te halen en geprobeerd om de do and dont te gebruiken en en ik heb nog een film rol toe te voegen 
+</details>
+
+<details>
+<summary>25-11 nieuwe schetsen gestalt principes</summary>
 ik heb vandaag nieuwe schetsen gemaakt en ontvangen op verschillende gestalt principes
 
 Noem 3 Gestalt- of Design principes op en laat de ander uitleggen wat ze betekenen en doen.
@@ -300,13 +234,86 @@ witruimte
 </details>
 
 <details>
-<summary>26-11</summary>
-ik vandaag niet heel veel tijd dus ik de code op geschoon door de tijdelijke divjes weg te halen en geprobeerd om de do and dont te gebruiken en en ik heb  nog een film rol toe te voegen 
+<summary>24-11 animatie filmrol</summary>
+ik heb vandaag gewerkt aan het uit rollen en de animatie van de metalen filmrol en dat de dat werkelijke filmrol er ook nog uitkomt achterna. Ik had alleen een beetje moeite met de grootte van de metalen filmrol want wat er achterna moet komen moet wel groot genoeg zijn dat ik er nog wel op kan typen en een plaatje kan zetten maar niet te groot dat het het hele scherm op neemt. of misschien wel dit heb ik nog niet getest of dit te veel is, want ik heb nog steeds dat ik een beetje ruimte te kort heb ik kan ook doen
+<img src="readme-images\Schermafbeelding 2026-11-23 151251.png" alt ="flag" witdh="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-23 151258.png" alt ="flag" witdh="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-24 162537.png" alt ="flag" witdh="600"> 
+<img src="readme-images\Schermafbeelding 2026-11-24 164441.png" alt ="flag" witdh="600"> 
 </details>
+
 <details>
-<summary>27-11</summary>
-feedback van gesprek met leraar:
-meer vragen aan de leraren of het goed is dus nu wat meer dingen verwijderen 
-meer css code in elkaar zetten zodat je beter kan zien waar het bij hoort 
-read me aanpassen
+<summary>23-11 in illustrator filmrol gemaakt</summary>
+
+Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?
+lange zinnen die niet responsive zijn
+
+Vertel welke volgende stap je neemt om je website responsive te maken.
+ik ga proberen om het klikbaar te maken en een een maxwidth toe te voegen om er voor te zorgen dat het voor elke groot scherm werkt
+
+Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?
+geen idee hier moet ik nog naar kijken
+
+ik heb in illustrator een film rol gemaakt en geleerd over mask en het substitueren er van om gaten er in te maken om het doorzichtig te maken.
+
+ik heb ook met linear gradients een film rol gemaakt waar ik dan de tekst en de plaatje op kan zetten als je op de metalen film rol hebt geklikt
+
+</details>
+
+<details>
+<summary>20-11</summary>
+<img src="readme-images\Schermafbeelding 2026-11-27 091110.png" alt ="flag" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091128.png" alt ="flag" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091137.png" alt ="flag" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091146.png" alt ="flag" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-27 091152.png" alt ="flag" witdh="600">
+ik heb geleerd over transparent en de andere gradients en hoe je die moet gebruiken het is nog niet gelukt om te leren over before en after te leren. maar wel om een een moeilijke vlag te maken namelijk de flag van monaco.
+</details>
+
+<details>
+<summary>19-11 eerste versie kleurenpalet uitkiezen</summary>
+<img src="readme-images\Schermafbeelding 2026-11-19 162437.png" alt ="screenshot lettertype" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 162622.png" alt ="screenshot lettertype" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 162819.png" alt ="screenshot lettertype" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163212.png" alt ="screenshot kleurenpalet" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163109.png" alt ="screenshot kleurenpalet" witdh="600">
+<img src="readme-images\Schermafbeelding 2026-11-19 163015.png" alt ="screenshot kleurenpalet" witdh="600">
+</details>
+
+<details>
+<summary>18-11 ideeën verzinnen digtal garden</summary>
+<img src="readme-images/WhatsApp Image 2026-11-18 at 12.05.42.jpeg" alt ="foto crazy8" witdh="600">
+ik heb hier 8 verschillende ideeën verzonnen voor de digtal garden. de eerste paar zijn een beetje basic door te spelen met de locatie van de elementen. daarna was ik wat origneler met de ideeen. Nummer 5 is bijvoorbeeld een film rol wat je uit rolt om mijn mening te zien en nummer 7 is dat je informatie ziet op een bioscoopscherm.
+
+Mijn tafelgenoten vonden nummer 5 en 7 ook het mooist en orgineelst dus ik ga kijken of ik daar iets mee kan doen voor css.
+
+ik heb ook visual research gedaan zie miro
+
+</details>
+
+<details>
+<summary>16-11</summary>
+
+1 Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.
+het is een persoonlijke website dat niet op andere bedrijven afhangt om
+
+2 Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.
+6 verschillende factoren hoe fluide het is hoe interactief het is hoe toegankelijk het is hoe veel dat a het op neemt en hoe expresief het is en heo leuk verrassend het is
+
+3 Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.
+https://ky.fyi/
+https://timobecker.com/
+
+</details>
+
+<details>
+<summary>9-11 set up doen website</summary>
+
+1 Leg uit wat een source hosting platform is en voor welke jij gekozen hebt.
+een platform waar je website domeinen kan kopen om te hosten om een website te krijgen
+2 Vertel welke domeinnaam jij gekozen hebt en hoe je die hebt gekoppeld aan jouw pagina.
+mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.nl ik vond het grappig dat je het juiste aantal m's moet typen om de website te kunnen openen veel stappen in dlo te volgen
+3 Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden.
+code aanpassen in vscode omdat die gelinked is aan mijn domein naam
+
 </details>
